@@ -67,6 +67,48 @@ DEBUG_STOPS = {
     ],
 }
 
+# The FLIC player waits with a delay routine (eax = milliseconds) that counts
+# the memory-refresh bit of port 61h, 32.768 periods per millisecond.  Emulators
+# toggle that bit on every read, so the delay is many times too short.  The new
+# body times the wait with channel 2 of the 1.193182 MHz timer, speaker off.
+FLI_DELAY = {
+    'TTL.EXE': (0x1a4af, 0x1a4ea,
+                '535289c2c1e20fbbe803000089d0c1fa1ff7fb89c2eb1db861000000e85a1e0000'
+                'a81075f2b861000000e84c1e0000a81074f24a85d27fdf5a5bc3'),
+}
+DELAY_CODE = """
+    push ebx
+    push ecx
+    push edx
+    imul ecx, eax, 1193
+    in al, 0x61
+    and al, 0xfc
+    or al, 1
+    out 0x61, al
+    mov al, 0xb4
+    out 0x43, al
+    xor ebx, ebx
+    mov al, bl
+    out 0x42, al
+    out 0x42, al
+poll:
+    mov al, 0x80
+    out 0x43, al
+    in al, 0x42
+    mov dl, al
+    in al, 0x42
+    mov dh, al
+    xchg ebx, edx
+    sub edx, ebx
+    movzx edx, dx
+    sub ecx, edx
+    jg poll
+    pop edx
+    pop ecx
+    pop ebx
+    ret
+"""
+
 ks = keystone.Ks(keystone.KS_ARCH_X86, keystone.KS_MODE_32)
 
 
@@ -175,6 +217,14 @@ def patch(path, out):
     for va, old, new in DEBUG_STOPS.get(name, []):
         p.expect(va, old)
         p.write(va, bytes.fromhex(new))
+
+    # 8. animation delay
+    if name in FLI_DELAY:
+        va, end, old = FLI_DELAY[name]
+        p.expect(va, old)
+        code = asm(DELAY_CODE, va)
+        assert len(code) <= end - va
+        p.write(va, code.ljust(end - va, b'\x90'))
 
     with open(out, 'wb') as f:
         f.write(p.buf)
