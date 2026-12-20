@@ -888,6 +888,19 @@
    "reason": ""
   },
   {
+   "id": "1-7:goal",
+   "resource": "SCENARIO/1-7.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n 동굴의 곳곳을 탐색하며\n 마장기와 선발 탐색대의\n 흔적을 추적\n",
+   "source_sha256": "b2acb7ec2d00a89fb034a9ca09fd2d0e525941374f898fb0c5ebb6a058454b1c",
+   "target": "探索洞窟各处，\n追踪魔装机和先遣\n探索队的踪迹",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "b2acb7ec2d00a89fb034a9ca09fd2d0e525941374f898fb0c5ebb6a058454b1c",
+   "reason": ""
+  },
+  {
    "id": "1-7:001",
    "resource": "SCENARIO/1-7.SCE",
    "context": "speaker 0/118",
@@ -1340,6 +1353,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "1-8:goal",
+   "resource": "SCENARIO/1-8.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\nGS를 이용해 동굴을 탐색\n",
+   "source_sha256": "c42c7095490b655e39ee55fab365b75bbde6bbb2a135074e6170b10b1aa0448a",
+   "target": "派GS探索洞窟",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "c42c7095490b655e39ee55fab365b75bbde6bbb2a135074e6170b10b1aa0448a",
    "reason": ""
   },
   {
@@ -1863,6 +1889,19 @@
    "reason": ""
   },
   {
+   "id": "1-9:goal",
+   "resource": "SCENARIO/1-9.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n동굴을 빠져나간다\n",
+   "source_sha256": "de9c424233395707bf0f057acbbd62c409e147f8e3e72edf7f796d08bc48bbe5",
+   "target": "离开洞窟",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "de9c424233395707bf0f057acbbd62c409e147f8e3e72edf7f796d08bc48bbe5",
+   "reason": ""
+  },
+  {
    "id": "1-9:001",
    "resource": "SCENARIO/1-9.SCE",
    "context": "speaker 0/18",
@@ -2016,6 +2055,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "1-10:goal",
+   "resource": "SCENARIO/1-10.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n고블린 전멸\n",
+   "source_sha256": "33e732ee7501019b098504f1dca98a8bbf9a46f2f2fbbdd15ad771114c083253",
+   "target": "全歼哥布林",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "33e732ee7501019b098504f1dca98a8bbf9a46f2f2fbbdd15ad771114c083253",
    "reason": ""
   },
   {
@@ -2539,6 +2591,19 @@
    "reason": ""
   },
   {
+   "id": "2-3:goal",
+   "resource": "SCENARIO/2-3.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n 아군의 전진을 방해하는\n 고블린들을 모두 격파\n 하라!\n",
+   "source_sha256": "992b8aaa43e97fc746f3ca1661cb2acc41c5b266dcedc6164b99d34f90a5f6a9",
+   "target": "将阻碍我军前进的\n哥布林全部击破！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "992b8aaa43e97fc746f3ca1661cb2acc41c5b266dcedc6164b99d34f90a5f6a9",
+   "reason": ""
+  },
+  {
    "id": "2-3:001",
    "resource": "SCENARIO/2-3.SCE",
    "context": "speaker 0/1",
@@ -2981,6 +3046,19 @@
    "reason": ""
   },
   {
+   "id": "2-4A:goal",
+   "resource": "SCENARIO/2-4A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n 제국으로 운송되는 \n 영광의 홀을 탈취하라!\n",
+   "source_sha256": "dd4cbb10ad7d34b825f17e8f00585709cb85b675ef74caf801e6d4d46a4169b5",
+   "target": "夺取运往帝国的\n荣耀权杖！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "dd4cbb10ad7d34b825f17e8f00585709cb85b675ef74caf801e6d4d46a4169b5",
+   "reason": ""
+  },
+  {
    "id": "2-4A:001",
    "resource": "SCENARIO/2-4A.SCE",
    "context": "speaker 2/5",
@@ -3303,6 +3381,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "2-5:goal",
+   "resource": "SCENARIO/2-5.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n 제국의 추격대를 피하여\n 이올린을 지도 북쪽으로\n 탈출시켜라!\n\n",
+   "source_sha256": "1d612c08750080f9f6355b208ee44207c992082962bb8ee3fe3094924eef691b",
+   "target": "避开帝国的追击队，\n让伊奥琳逃往\n地图北侧！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "1d612c08750080f9f6355b208ee44207c992082962bb8ee3fe3094924eef691b",
    "reason": ""
   },
   {
@@ -4021,6 +4112,19 @@
    "reason": ""
   },
   {
+   "id": "2-6:goal",
+   "resource": "SCENARIO/2-6.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n 제국의 저지선을 \n 돌파하여 강의 반대편\n 끝으로 아군을 \n 이동시킨다.\n",
+   "source_sha256": "50e1792967b7cb4373e17528c44a445cc1e6fdcd5f524afce43c1a3b9c88600f",
+   "target": "突破帝国的封锁线，\n将我军移动到河对岸\n的尽头",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "50e1792967b7cb4373e17528c44a445cc1e6fdcd5f524afce43c1a3b9c88600f",
+   "reason": ""
+  },
+  {
    "id": "2-6:001",
    "resource": "SCENARIO/2-6.SCE",
    "context": "speaker 0/1",
@@ -4265,6 +4369,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "3-2:goal",
+   "resource": "SCENARIO/3-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n 실버애로우 일행을 안내\n 하여 지도의 북서쪽끝\n 으로 이동하라!\n\n",
+   "source_sha256": "2efddba3d469a7634fd935e2520d76270a32caeca2df0efb0251ac9506b42c72",
+   "target": "护送银箭一行\n前往地图西北角！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "2efddba3d469a7634fd935e2520d76270a32caeca2df0efb0251ac9506b42c72",
    "reason": ""
   },
   {
@@ -4577,6 +4694,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "3-3:goal",
+   "resource": "SCENARIO/3-3.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n 실버애로우일행을 \n 안내하여 동굴을\n 빠져나가라!\n",
+   "source_sha256": "93006334e137c39b02dfe3035b4b772bdf2c95fbcd69bdba29fc11e915957022",
+   "target": "护送银箭一行\n离开洞窟！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "93006334e137c39b02dfe3035b4b772bdf2c95fbcd69bdba29fc11e915957022",
    "reason": ""
   },
   {
@@ -10638,6 +10768,19 @@
    "reason": ""
   },
   {
+   "id": "4-2:goal",
+   "resource": "SCENARIO/4-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\nGS의 안내를 따라 북서쪽\n루트로 이동한다.\n",
+   "source_sha256": "0ce08419bc4a48331ce0a5285f820837002e6166ba98610bda82d7a6a1b0f5f2",
+   "target": "跟随GS的引导，\n沿西北路线前进",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "0ce08419bc4a48331ce0a5285f820837002e6166ba98610bda82d7a6a1b0f5f2",
+   "reason": ""
+  },
+  {
    "id": "4-2:001",
    "resource": "SCENARIO/4-2.SCE",
    "context": "speaker 0/18",
@@ -13339,6 +13482,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "4-5A:goal",
+   "resource": "SCENARIO/4-5A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n캘리퍼족의 파상공세를\n저지하라.\n",
+   "source_sha256": "10f57bac3c21df01f63a7958e4b3cf09acc900c7bc03bac0cea41daea8f6578d",
+   "target": "阻止卡利珀族的\n轮番猛攻",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "10f57bac3c21df01f63a7958e4b3cf09acc900c7bc03bac0cea41daea8f6578d",
    "reason": ""
   },
   {
@@ -17112,6 +17268,19 @@
    "reason": ""
   },
   {
+   "id": "5-2:goal",
+   "resource": "SCENARIO/5-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n카심을 도와 파괴신상을\n입수하라.\n",
+   "source_sha256": "e81b18e826285a4b7fd94ff9216b33176d6d8f28852069ad2fd847defcb3ccc3",
+   "target": "协助卡西姆\n取得破坏神像",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "e81b18e826285a4b7fd94ff9216b33176d6d8f28852069ad2fd847defcb3ccc3",
+   "reason": ""
+  },
+  {
    "id": "5-2:001",
    "resource": "SCENARIO/5-2.SCE",
    "context": "speaker 0/115",
@@ -17213,6 +17382,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "5-2A:goal",
+   "resource": "SCENARIO/5-2A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n파괴신상의 운반을 위해\n모든 정령들을 말살하라.\n",
+   "source_sha256": "041c28d5f125063a802181b1dd075cba93e9e489084c5e8e061b7a01333dadc6",
+   "target": "为运走破坏神像，\n消灭所有精灵",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "041c28d5f125063a802181b1dd075cba93e9e489084c5e8e061b7a01333dadc6",
    "reason": ""
   },
   {
@@ -18152,6 +18334,19 @@
    "reason": ""
   },
   {
+   "id": "6-2:goal",
+   "resource": "SCENARIO/6-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n와이번섬 조사.\n",
+   "source_sha256": "2c7d0f57caf3a476788a116f9c2d7b5b5cda0be1f4648531f9f128f515fdec0d",
+   "target": "调查飞龙岛",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "2c7d0f57caf3a476788a116f9c2d7b5b5cda0be1f4648531f9f128f515fdec0d",
+   "reason": ""
+  },
+  {
    "id": "6-2:001",
    "resource": "SCENARIO/6-2.SCE",
    "context": "speaker 0/3",
@@ -18214,6 +18409,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "6-4:goal",
+   "resource": "SCENARIO/6-4.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n아군의 진군을 방해하는\n제국의 유격대를 \n전멸시킨다.\n",
+   "source_sha256": "b1cf430c00c8e8160b0f9693a8881ad042fb02756c3bd3727577c0650239ea2e",
+   "target": "歼灭阻碍我军进军的\n帝国游击队",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "b1cf430c00c8e8160b0f9693a8881ad042fb02756c3bd3727577c0650239ea2e",
    "reason": ""
   },
   {
@@ -18490,6 +18698,19 @@
    "reason": ""
   },
   {
+   "id": "6-6:goal",
+   "resource": "SCENARIO/6-6.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n마을에 침입한 제국군을\n격퇴한다.\n",
+   "source_sha256": "38111a95d716b5beb3310bd21b7bc750dd8bf7922f3373dd89295b32614405a7",
+   "target": "击退侵入村子的帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "38111a95d716b5beb3310bd21b7bc750dd8bf7922f3373dd89295b32614405a7",
+   "reason": ""
+  },
+  {
    "id": "6-6:001",
    "resource": "SCENARIO/6-6.SCE",
    "context": "speaker 1/4",
@@ -18708,6 +18929,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "6-7:goal",
+   "resource": "SCENARIO/6-7.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n태양의 신전에 침입한 \n제국군의 파괴신상탈취를\n전력 저지한다.\n",
+   "source_sha256": "b83999551c2e7bf2c558326f7c02ab0fdc989cbddd86334f36604f4bcedf5319",
+   "target": "全力阻止侵入\n太阳神殿的帝国军\n夺取破坏神像",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "b83999551c2e7bf2c558326f7c02ab0fdc989cbddd86334f36604f4bcedf5319",
    "reason": ""
   },
   {
@@ -19842,6 +20076,19 @@
    "reason": ""
   },
   {
+   "id": "7-5:goal",
+   "resource": "SCENARIO/7-5.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군에 포위된 저항군\n들을 구출한다.\n",
+   "source_sha256": "129917c20d968b9c4640302ca302de675f53d3a8e0087731c5bfd67cc74a31ab",
+   "target": "救出被帝国军包围的\n抵抗军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "129917c20d968b9c4640302ca302de675f53d3a8e0087731c5bfd67cc74a31ab",
+   "reason": ""
+  },
+  {
    "id": "7-5:001",
    "resource": "SCENARIO/7-5.SCE",
    "context": "speaker 2/8",
@@ -20411,6 +20658,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "7-7:goal",
+   "resource": "SCENARIO/7-7.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국의 요새를 점령하라!\n",
+   "source_sha256": "1fa20b9d873274107ceaa52b4c3042a8cde7a0b2bb219e00b281ed0ea46616bb",
+   "target": "占领帝国的要塞！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "1fa20b9d873274107ceaa52b4c3042a8cde7a0b2bb219e00b281ed0ea46616bb",
    "reason": ""
   },
   {
@@ -21220,6 +21480,19 @@
    "reason": ""
   },
   {
+   "id": "7-9:goal",
+   "resource": "SCENARIO/7-9.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군에 포위된 \n아르시아를 구출하라!\n",
+   "source_sha256": "9c134ca11b15dfa93fb46ee00d9b0b1a9f187fca31702ddc0ebfb6b88cdc1a1c",
+   "target": "救出被帝国军包围的\n阿尔西娅！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "9c134ca11b15dfa93fb46ee00d9b0b1a9f187fca31702ddc0ebfb6b88cdc1a1c",
+   "reason": ""
+  },
+  {
    "id": "7-9:001",
    "resource": "SCENARIO/7-9.SCE",
    "context": "speaker 0/2",
@@ -21438,6 +21711,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "7-10:goal",
+   "resource": "SCENARIO/7-10.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국의 포위망을 뚫고\n남쪽으로 이동한다.\n",
+   "source_sha256": "8bf1a1a61e410b2769ea72427be04e0b5fad35007c56c7615e6d04cfcc3a779b",
+   "target": "突破帝国的包围网，\n向南移动",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "8bf1a1a61e410b2769ea72427be04e0b5fad35007c56c7615e6d04cfcc3a779b",
    "reason": ""
   },
   {
@@ -22585,6 +22871,19 @@
    "reason": ""
   },
   {
+   "id": "9-3:goal",
+   "resource": "SCENARIO/9-3.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n전장을 가로질러 서쪽의\n요새로 직행한다.\n",
+   "source_sha256": "f5441bf52f244dcdc7e4624734f2ac720b675c334da51e0e8ef4ae7e659578c3",
+   "target": "横穿战场，\n直奔西侧的要塞",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "f5441bf52f244dcdc7e4624734f2ac720b675c334da51e0e8ef4ae7e659578c3",
+   "reason": ""
+  },
+  {
    "id": "9-3:001",
    "resource": "SCENARIO/9-3.SCE",
    "context": "speaker 0/1",
@@ -23651,6 +23950,19 @@
    "reason": ""
   },
   {
+   "id": "9-6:goal",
+   "resource": "SCENARIO/9-6.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국에 잡혀온 포로들을\n구출한다.\n",
+   "source_sha256": "b10a0386adc45ae8e7c8a492451637d443272dde8db5b2dea15d48712a7b8d62",
+   "target": "救出被帝国抓来的俘虏",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "b10a0386adc45ae8e7c8a492451637d443272dde8db5b2dea15d48712a7b8d62",
+   "reason": ""
+  },
+  {
    "id": "9-6:001",
    "resource": "SCENARIO/9-6.SCE",
    "context": "speaker 0/113",
@@ -24223,6 +24535,19 @@
    "reason": ""
   },
   {
+   "id": "9-7:goal",
+   "resource": "SCENARIO/9-7.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n정비중인 아수라를 \n파괴하고 대기중인 궁수\n들을 격파한다.\n",
+   "source_sha256": "19cc846a49a5e491acde5e675d720afd555d71962aa01382d59677e479648a19",
+   "target": "破坏整备中的阿修罗，\n击破待命的弓手",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "19cc846a49a5e491acde5e675d720afd555d71962aa01382d59677e479648a19",
+   "reason": ""
+  },
+  {
    "id": "9-7:001",
    "resource": "SCENARIO/9-7.SCE",
    "context": "speaker 2/10",
@@ -24376,6 +24701,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "9-8:goal",
+   "resource": "SCENARIO/9-8.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n적의 사령관을 격파하여\n요새를 탈환한다.\n",
+   "source_sha256": "f061a0791e85f85dfdb5c4d05c7bb5519105aca550c1fb76e4b9b1daa6e7b5bb",
+   "target": "击破敌司令官，\n夺回要塞",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "f061a0791e85f85dfdb5c4d05c7bb5519105aca550c1fb76e4b9b1daa6e7b5bb",
    "reason": ""
   },
   {
@@ -25055,6 +25393,19 @@
    "reason": ""
   },
   {
+   "id": "9-10:goal",
+   "resource": "SCENARIO/9-10.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n아스타니아에 침입한\n제국군을 격퇴하라!\n",
+   "source_sha256": "ce7cbc047f3cd264d4d760704176e9ca519ba39bad454c3d1935d50b5f14f398",
+   "target": "击退侵入阿斯塔尼亚的\n帝国军！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "ce7cbc047f3cd264d4d760704176e9ca519ba39bad454c3d1935d50b5f14f398",
+   "reason": ""
+  },
+  {
    "id": "9-10:001",
    "resource": "SCENARIO/9-10.SCE",
    "context": "speaker 0/22",
@@ -25143,6 +25494,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "10-4:goal",
+   "resource": "SCENARIO/10-4.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군 지휘관을 격파\n",
+   "source_sha256": "fc6607ef599f056ce9c197e44690265eb8fd31cc678760f6acb01e8f0b3bae42",
+   "target": "击破帝国军指挥官",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "fc6607ef599f056ce9c197e44690265eb8fd31cc678760f6acb01e8f0b3bae42",
    "reason": ""
   },
   {
@@ -25559,6 +25923,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "10-5:goal",
+   "resource": "SCENARIO/10-5.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군 지휘관을 격파\n",
+   "source_sha256": "fc6607ef599f056ce9c197e44690265eb8fd31cc678760f6acb01e8f0b3bae42",
+   "target": "击破帝国军指挥官",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "fc6607ef599f056ce9c197e44690265eb8fd31cc678760f6acb01e8f0b3bae42",
    "reason": ""
   },
   {
@@ -26212,6 +26589,19 @@
    "reason": ""
   },
   {
+   "id": "10-10:goal",
+   "resource": "SCENARIO/10-10.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n적 전투비행정을 전멸\n",
+   "source_sha256": "45af773d9faadae3c6709e21db6bd6da038e4ca9060e70d58826c86df1a4b4e2",
+   "target": "全歼敌方战斗飞艇",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "45af773d9faadae3c6709e21db6bd6da038e4ca9060e70d58826c86df1a4b4e2",
+   "reason": ""
+  },
+  {
    "id": "10-10:001",
    "resource": "SCENARIO/10-10.SCE",
    "context": "speaker 0/4",
@@ -26248,6 +26638,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "10-11:goal",
+   "resource": "SCENARIO/10-11.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군을 전멸 시킨다.\n",
+   "source_sha256": "4068093aaf07e55f2a90ea5e5a7f15df73f46728bc5b39ff584ce7b8b7f41567",
+   "target": "全歼帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4068093aaf07e55f2a90ea5e5a7f15df73f46728bc5b39ff584ce7b8b7f41567",
    "reason": ""
   },
   {
@@ -26482,6 +26885,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "12-3:goal",
+   "resource": "SCENARIO/12-3.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n산적 두목을 격파\n",
+   "source_sha256": "ac3d10a7f1a08e5c5b431e9e8f778b4a63176572397a92689d82d10b5d5f4216",
+   "target": "击破山贼头目",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "ac3d10a7f1a08e5c5b431e9e8f778b4a63176572397a92689d82d10b5d5f4216",
    "reason": ""
   },
   {
@@ -26729,6 +27145,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "12-5:goal",
+   "resource": "SCENARIO/12-5.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n산적을 전멸\n",
+   "source_sha256": "ae2102b46c239432fe504baf0ea83d26a07d180304955d300701bc69251d2eed",
+   "target": "全歼山贼",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "ae2102b46c239432fe504baf0ea83d26a07d180304955d300701bc69251d2eed",
    "reason": ""
   },
   {
@@ -27044,6 +27473,19 @@
    "reason": ""
   },
   {
+   "id": "12-6:goal",
+   "resource": "SCENARIO/12-6.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n산적을 전멸\n",
+   "source_sha256": "ae2102b46c239432fe504baf0ea83d26a07d180304955d300701bc69251d2eed",
+   "target": "全歼山贼",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "ae2102b46c239432fe504baf0ea83d26a07d180304955d300701bc69251d2eed",
+   "reason": ""
+  },
+  {
    "id": "12-6:001",
    "resource": "SCENARIO/12-6.SCE",
    "context": "speaker 0/18",
@@ -27301,6 +27743,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "12-8:goal",
+   "resource": "SCENARIO/12-8.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n스트라이더와 사라의\n대화, 또는 발키리 전멸\n                     \n",
+   "source_sha256": "471dcc846256b29653b54d3713213ce259808cfab3a5117c0118594e01cfe890",
+   "target": "斯特赖德与萨拉对话，\n或全歼女武神",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "471dcc846256b29653b54d3713213ce259808cfab3a5117c0118594e01cfe890",
    "reason": ""
   },
   {
@@ -27733,6 +28188,19 @@
    "reason": ""
   },
   {
+   "id": "12-9:goal",
+   "resource": "SCENARIO/12-9.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n발탄족 전멸 전,\n제국군을 전멸\n",
+   "source_sha256": "48b14680547a895c5ee2b2b63511051d895ba2475b17f255fb69d610bec52a02",
+   "target": "在巴尔坦族全灭之前，\n全歼帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "48b14680547a895c5ee2b2b63511051d895ba2475b17f255fb69d610bec52a02",
+   "reason": ""
+  },
+  {
    "id": "12-9:001",
    "resource": "SCENARIO/12-9.SCE",
    "context": "speaker 2/4",
@@ -27964,6 +28432,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "12-10:goal",
+   "resource": "SCENARIO/12-10.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국장교를 격파\n",
+   "source_sha256": "eedb18715e08495036c716d322e307634ad2663b0b2e917821b293971906ae07",
+   "target": "击破帝国军官",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "eedb18715e08495036c716d322e307634ad2663b0b2e917821b293971906ae07",
    "reason": ""
   },
   {
@@ -28526,6 +29007,19 @@
    "reason": ""
   },
   {
+   "id": "12-10D:goal",
+   "resource": "SCENARIO/12-10D.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n로빈, 기쉬네들을 구출\n",
+   "source_sha256": "df2b387c012e2681ad2507498753348008a67ab9b65f24f3e779d5d2d7eb3674",
+   "target": "救出罗宾、基修奈等人",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "df2b387c012e2681ad2507498753348008a67ab9b65f24f3e779d5d2d7eb3674",
+   "reason": ""
+  },
+  {
    "id": "12-10D:001",
    "resource": "SCENARIO/12-10D.SCE",
    "context": "speaker 0/49",
@@ -28916,6 +29410,19 @@
    "reason": ""
   },
   {
+   "id": "13-1:goal",
+   "resource": "SCENARIO/13-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n적 지휘관 '리치'를 격파\n",
+   "source_sha256": "6dc002025de45f95adb1114e392f67d13f1cb42b24d47cf896805ddd6a117793",
+   "target": "击破敌指挥官“巫妖”",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "6dc002025de45f95adb1114e392f67d13f1cb42b24d47cf896805ddd6a117793",
+   "reason": ""
+  },
+  {
    "id": "13-1:001",
    "resource": "SCENARIO/13-1.SCE",
    "context": "speaker 0/1",
@@ -28978,6 +29485,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "13-1A:goal",
+   "resource": "SCENARIO/13-1A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군을 전멸\n",
+   "source_sha256": "4cb5fb91b6a7a3e34773ab6d2abf95748c0f76dd80d7bc4eba7076e88b6d483e",
+   "target": "全歼帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4cb5fb91b6a7a3e34773ab6d2abf95748c0f76dd80d7bc4eba7076e88b6d483e",
    "reason": ""
   },
   {
@@ -29176,6 +29696,19 @@
    "reason": ""
   },
   {
+   "id": "13-2:goal",
+   "resource": "SCENARIO/13-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n적 전투비행정을 전멸\n\n\n\n\n\n\n",
+   "source_sha256": "85cbeca5148aaf9c2ecadb0aea3ea01b9f21fe0ebe5a1d74871131d141a0bfc6",
+   "target": "全歼敌方战斗飞艇",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "85cbeca5148aaf9c2ecadb0aea3ea01b9f21fe0ebe5a1d74871131d141a0bfc6",
+   "reason": ""
+  },
+  {
    "id": "13-2:001",
    "resource": "SCENARIO/13-2.SCE",
    "context": "speaker 0/1",
@@ -29277,6 +29810,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "13-4:goal",
+   "resource": "SCENARIO/13-4.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n적 지휘관 '그리엄'을\n격파\n",
+   "source_sha256": "98804ae7c30c4ee9aef3dea409d669b2de219e26b00045b3bafb71aa989aa64a",
+   "target": "击破敌指挥官\n“格里厄姆”",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "98804ae7c30c4ee9aef3dea409d669b2de219e26b00045b3bafb71aa989aa64a",
    "reason": ""
   },
   {
@@ -29602,6 +30148,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "13-6:goal",
+   "resource": "SCENARIO/13-6.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n적 수뇌 '한조'를 격파\n",
+   "source_sha256": "9d0ef0b00d9292782d0a6acf1ecf4826a49cb38bdb678882ba400f14df42a4e0",
+   "target": "击破敌首脑“半藏”",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "9d0ef0b00d9292782d0a6acf1ecf4826a49cb38bdb678882ba400f14df42a4e0",
    "reason": ""
   },
   {
@@ -30151,6 +30710,19 @@
    "reason": ""
   },
   {
+   "id": "13-7:goal",
+   "resource": "SCENARIO/13-7.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n적 지휘관 '카슈타르'를\n격파\n",
+   "source_sha256": "3eab640a98cd71bbde20b38f5f232af7e547832c77ef40c05e1337165d214f38",
+   "target": "击破敌指挥官\n“卡什塔尔”",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "3eab640a98cd71bbde20b38f5f232af7e547832c77ef40c05e1337165d214f38",
+   "reason": ""
+  },
+  {
    "id": "13-7:001",
    "resource": "SCENARIO/13-7.SCE",
    "context": "speaker 0/106",
@@ -30655,6 +31227,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "13-9:goal",
+   "resource": "SCENARIO/13-9.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군을 전멸\n",
+   "source_sha256": "4cb5fb91b6a7a3e34773ab6d2abf95748c0f76dd80d7bc4eba7076e88b6d483e",
+   "target": "全歼帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4cb5fb91b6a7a3e34773ab6d2abf95748c0f76dd80d7bc4eba7076e88b6d483e",
    "reason": ""
   },
   {
@@ -31490,6 +32075,19 @@
    "reason": ""
   },
   {
+   "id": "15-1A:goal",
+   "resource": "SCENARIO/15-1A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n트리시스군을 전멸\n",
+   "source_sha256": "8153663f25d7722e52c9abfdbca35f32764308f9f6e8e38f004b764ee1c55d6e",
+   "target": "全歼特里西斯军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "8153663f25d7722e52c9abfdbca35f32764308f9f6e8e38f004b764ee1c55d6e",
+   "reason": ""
+  },
+  {
    "id": "15-1A:001",
    "resource": "SCENARIO/15-1A.SCE",
    "context": "speaker 0/1",
@@ -31565,6 +32163,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "15-1B:goal",
+   "resource": "SCENARIO/15-1B.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n트리시스군을 전멸\n",
+   "source_sha256": "8153663f25d7722e52c9abfdbca35f32764308f9f6e8e38f004b764ee1c55d6e",
+   "target": "全歼特里西斯军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "8153663f25d7722e52c9abfdbca35f32764308f9f6e8e38f004b764ee1c55d6e",
    "reason": ""
   },
   {
@@ -31799,6 +32410,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "15-2:goal",
+   "resource": "SCENARIO/15-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n적 지휘관 '카심'을 격파\n",
+   "source_sha256": "44e2861a35ec934ab36c305238f61b59912b37c4512efbb025f9e4cdb8d3cbe3",
+   "target": "击破敌指挥官“卡西姆”",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "44e2861a35ec934ab36c305238f61b59912b37c4512efbb025f9e4cdb8d3cbe3",
    "reason": ""
   },
   {
@@ -32150,6 +32774,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "15-2A:goal",
+   "resource": "SCENARIO/15-2A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n동쪽으로 전진\n",
+   "source_sha256": "686cdac950b9b3f022daf2950f37e45853c6a11121fa0c379d52d5b4eafba2ca",
+   "target": "向东前进",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "686cdac950b9b3f022daf2950f37e45853c6a11121fa0c379d52d5b4eafba2ca",
    "reason": ""
   },
   {
@@ -32514,6 +33151,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "15-2B:goal",
+   "resource": "SCENARIO/15-2B.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "                \n동쪽으로 전진\n",
+   "source_sha256": "7395d74d179e4f91427cfd0afbb62e6fe69e460a3618c433ec5ee926ac884670",
+   "target": "向东前进",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "7395d74d179e4f91427cfd0afbb62e6fe69e460a3618c433ec5ee926ac884670",
    "reason": ""
   },
   {
@@ -35065,6 +35715,19 @@
    "reason": ""
   },
   {
+   "id": "16-2:goal",
+   "resource": "SCENARIO/16-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n동쪽의 계단을 통해\n이층으로 진행\n",
+   "source_sha256": "0f0ee0607129947e7a762bdb8a611031c8a77d644b1236c220e5591342d973fd",
+   "target": "经由东侧的楼梯\n前往二层",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "0f0ee0607129947e7a762bdb8a611031c8a77d644b1236c220e5591342d973fd",
+   "reason": ""
+  },
+  {
    "id": "16-2:001",
    "resource": "SCENARIO/16-2.SCE",
    "context": "speaker 0/48",
@@ -35452,6 +36115,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "16-2A:goal",
+   "resource": "SCENARIO/16-2A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n'크로우'가 있는 장소로\n이동\n",
+   "source_sha256": "4dd1004c798e7fa0362a4e486fa4b11ede50207af77f84edc197915575ad80c7",
+   "target": "前往“克罗”所在之处",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4dd1004c798e7fa0362a4e486fa4b11ede50207af77f84edc197915575ad80c7",
    "reason": ""
   },
   {
@@ -36937,6 +37613,19 @@
    "reason": ""
   },
   {
+   "id": "17-5:goal",
+   "resource": "SCENARIO/17-5.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n산적 두목을 격파\n",
+   "source_sha256": "ac3d10a7f1a08e5c5b431e9e8f778b4a63176572397a92689d82d10b5d5f4216",
+   "target": "击破山贼头目",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "ac3d10a7f1a08e5c5b431e9e8f778b4a63176572397a92689d82d10b5d5f4216",
+   "reason": ""
+  },
+  {
    "id": "17-5:001",
    "resource": "SCENARIO/17-5.SCE",
    "context": "speaker 0/64",
@@ -37051,6 +37740,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "17-6:goal",
+   "resource": "SCENARIO/17-6.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n태양석 입수 후 탈출\n",
+   "source_sha256": "4ae322a961db572a6f0ae09a1974f9484d0eb97235d6647cfaa7f7973f856749",
+   "target": "取得太阳石后脱离",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4ae322a961db572a6f0ae09a1974f9484d0eb97235d6647cfaa7f7973f856749",
    "reason": ""
   },
   {
@@ -37220,6 +37922,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "18-1:goal",
+   "resource": "SCENARIO/18-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군을 전멸\n",
+   "source_sha256": "4cb5fb91b6a7a3e34773ab6d2abf95748c0f76dd80d7bc4eba7076e88b6d483e",
+   "target": "全歼帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4cb5fb91b6a7a3e34773ab6d2abf95748c0f76dd80d7bc4eba7076e88b6d483e",
    "reason": ""
   },
   {
@@ -37402,6 +38117,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "18-4:goal",
+   "resource": "SCENARIO/18-4.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군을 전멸\n",
+   "source_sha256": "4cb5fb91b6a7a3e34773ab6d2abf95748c0f76dd80d7bc4eba7076e88b6d483e",
+   "target": "全歼帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4cb5fb91b6a7a3e34773ab6d2abf95748c0f76dd80d7bc4eba7076e88b6d483e",
    "reason": ""
   },
   {
@@ -37662,6 +38390,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "18-4A:goal",
+   "resource": "SCENARIO/18-4A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군을 전멸\n",
+   "source_sha256": "4cb5fb91b6a7a3e34773ab6d2abf95748c0f76dd80d7bc4eba7076e88b6d483e",
+   "target": "全歼帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4cb5fb91b6a7a3e34773ab6d2abf95748c0f76dd80d7bc4eba7076e88b6d483e",
    "reason": ""
   },
   {
@@ -38182,6 +38923,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "18-5:goal",
+   "resource": "SCENARIO/18-5.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n적 수뇌 '이루스'를 격파\n",
+   "source_sha256": "4affccba190d92b70f9da12e5669888031623c30278a24d88c79676551363738",
+   "target": "击破敌首脑“伊鲁斯”",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4affccba190d92b70f9da12e5669888031623c30278a24d88c79676551363738",
    "reason": ""
   },
   {
@@ -39251,6 +40005,19 @@
    "reason": ""
   },
   {
+   "id": "18-5D:goal",
+   "resource": "SCENARIO/18-5D.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n성검 '스탐블링거'를\n입수 후 탈출\n",
+   "source_sha256": "f0937f6c32940a671fb95f3f06457240a5ceb409865096bd59c8ad8d5c841efd",
+   "target": "取得圣剑“风暴使者”\n后脱离",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "f0937f6c32940a671fb95f3f06457240a5ceb409865096bd59c8ad8d5c841efd",
+   "reason": ""
+  },
+  {
    "id": "18-5D:001",
    "resource": "SCENARIO/18-5D.SCE",
    "context": "speaker 0/2",
@@ -39326,6 +40093,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "19-1:goal",
+   "resource": "SCENARIO/19-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n해적을 퇴치하라!\n",
+   "source_sha256": "fa232cf93ecc045919db168319c7c52f2f1de22fe063af263e445d29d39a6250",
+   "target": "击退海盗！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "fa232cf93ecc045919db168319c7c52f2f1de22fe063af263e445d29d39a6250",
    "reason": ""
   },
   {
@@ -39417,6 +40197,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "19-2:goal",
+   "resource": "SCENARIO/19-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n크라켄을 격파\n",
+   "source_sha256": "387fd245dde396c5a12940139a2056af7d8fc6b35732fa66c7b85451a23d430d",
+   "target": "击破海妖",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "387fd245dde396c5a12940139a2056af7d8fc6b35732fa66c7b85451a23d430d",
    "reason": ""
   },
   {
@@ -39521,6 +40314,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "20-3:goal",
+   "resource": "SCENARIO/20-3.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n크라켄을 격파한다.\n",
+   "source_sha256": "4f8283b1558193fcf5772427e727646aa912f95abec9d38cd874742776af5f28",
+   "target": "击破海妖",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4f8283b1558193fcf5772427e727646aa912f95abec9d38cd874742776af5f28",
    "reason": ""
   },
   {
@@ -39664,6 +40470,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "20-6:goal",
+   "resource": "SCENARIO/20-6.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n화룡을 격파하고 소서러\n쳐녀를 구한다.\n",
+   "source_sha256": "5818bb4bac587393bbd6726d744626936b82d614948f2e29711d9e1b78b63a34",
+   "target": "击破火龙，\n救出魔法师少女",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "5818bb4bac587393bbd6726d744626936b82d614948f2e29711d9e1b78b63a34",
    "reason": ""
   },
   {
@@ -40109,6 +40928,19 @@
    "reason": ""
   },
   {
+   "id": "20-8:goal",
+   "resource": "SCENARIO/20-8.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n상륙을 저지하는 해적들\n을 격파한다.\n",
+   "source_sha256": "bf7191ee2ccba6d96fe8dc3adea5aa44e01e3b412162539d09cc78a1c799205c",
+   "target": "击破阻止登陆的海盗",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "bf7191ee2ccba6d96fe8dc3adea5aa44e01e3b412162539d09cc78a1c799205c",
+   "reason": ""
+  },
+  {
    "id": "20-8:001",
    "resource": "SCENARIO/20-8.SCE",
    "context": "speaker 0/2",
@@ -40408,6 +41240,19 @@
    "reason": ""
   },
   {
+   "id": "22-1A:goal",
+   "resource": "SCENARIO/22-1A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n카자일행의 구출\n",
+   "source_sha256": "e2c9841587fb74f41cccfa6a1bca6e3268a1681a9132aa23d5adab3b19b8da32",
+   "target": "救出卡扎一行",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "e2c9841587fb74f41cccfa6a1bca6e3268a1681a9132aa23d5adab3b19b8da32",
+   "reason": ""
+  },
+  {
    "id": "22-1A:001",
    "resource": "SCENARIO/22-1A.SCE",
    "context": "speaker 0/81",
@@ -40668,6 +41513,19 @@
    "reason": ""
   },
   {
+   "id": "22-2A:goal",
+   "resource": "SCENARIO/22-2A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n봉인의 신전 발견\n",
+   "source_sha256": "cc074c7e163fb6879ee58ed72cb8a9da4f44ea9c65ae7fdcbecbe4895ff2c82b",
+   "target": "发现封印神殿",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "cc074c7e163fb6879ee58ed72cb8a9da4f44ea9c65ae7fdcbecbe4895ff2c82b",
+   "reason": ""
+  },
+  {
    "id": "22-2A:001",
    "resource": "SCENARIO/22-2A.SCE",
    "context": "speaker 10/0",
@@ -40772,6 +41630,19 @@
    "reason": ""
   },
   {
+   "id": "22-2B:goal",
+   "resource": "SCENARIO/22-2B.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n봉인의 신전을 발견\n\n",
+   "source_sha256": "78c8c7e9532ce08af7f9410811dea4df4266aa41a4002cc47564f707460e1fde",
+   "target": "发现封印神殿",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "78c8c7e9532ce08af7f9410811dea4df4266aa41a4002cc47564f707460e1fde",
+   "reason": ""
+  },
+  {
    "id": "22-2B:001",
    "resource": "SCENARIO/22-2B.SCE",
    "context": "speaker 10/0",
@@ -40863,6 +41734,19 @@
    "reason": ""
   },
   {
+   "id": "22-2C:goal",
+   "resource": "SCENARIO/22-2C.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n봉인의 신전을 발견\n",
+   "source_sha256": "2939d7d7859ea92bac3be36da069b22c791489956227739d7d883843190d27cb",
+   "target": "发现封印神殿",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "2939d7d7859ea92bac3be36da069b22c791489956227739d7d883843190d27cb",
+   "reason": ""
+  },
+  {
    "id": "22-2C:001",
    "resource": "SCENARIO/22-2C.SCE",
    "context": "speaker 10/0",
@@ -40938,6 +41822,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "23-1:goal",
+   "resource": "SCENARIO/23-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n드라우푸니르를 구출하고\n제국군을 전멸\n\n",
+   "source_sha256": "c2bf6aaa936d2eee079dba535dc4c9666fee7f43e22c42619e64cb20c32c1b31",
+   "target": "救出德劳普尼尔，\n全歼帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "c2bf6aaa936d2eee079dba535dc4c9666fee7f43e22c42619e64cb20c32c1b31",
    "reason": ""
   },
   {
@@ -41552,6 +42449,19 @@
    "reason": ""
   },
   {
+   "id": "23-2:goal",
+   "resource": "SCENARIO/23-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n아스타니아성을 수복\n\n",
+   "source_sha256": "849f70fc72a7dc16b843b0800f6fc1928860b0dffaf51ff4612f8037abd22ff8",
+   "target": "收复阿斯塔尼亚城",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "849f70fc72a7dc16b843b0800f6fc1928860b0dffaf51ff4612f8037abd22ff8",
+   "reason": ""
+  },
+  {
    "id": "23-2:001",
    "resource": "SCENARIO/23-2.SCE",
    "context": "speaker 0/101",
@@ -41864,6 +42774,19 @@
    "reason": ""
   },
   {
+   "id": "23-3:goal",
+   "resource": "SCENARIO/23-3.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n커티스제국요새 격파!\n\n",
+   "source_sha256": "de8b7e97b2b397ea20186557340306a3cedfb460de2cc812e72603e5159a60bf",
+   "target": "击破柯蒂斯帝国要塞！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "de8b7e97b2b397ea20186557340306a3cedfb460de2cc812e72603e5159a60bf",
+   "reason": ""
+  },
+  {
    "id": "23-3:001",
    "resource": "SCENARIO/23-3.SCE",
    "context": "speaker 0/2",
@@ -42108,6 +43031,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "23-4:goal",
+   "resource": "SCENARIO/23-4.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n펜드래건 주둔 제국군을\n격파!\n",
+   "source_sha256": "3f2f9704f4ff7bda0752e9c1ef9652a4e30ebb4175e69033621fe5c47d175115",
+   "target": "击破驻扎潘德拉贡的\n帝国军！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "3f2f9704f4ff7bda0752e9c1ef9652a4e30ebb4175e69033621fe5c47d175115",
    "reason": ""
   },
   {
@@ -42485,6 +43421,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "23-5:goal",
+   "resource": "SCENARIO/23-5.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n카심의 사막병단을 격파!\n",
+   "source_sha256": "a6d9cf3d816f88f8b16f3d5294b74e2b2d08feceefeaeef3ce9cb19723504d38",
+   "target": "击破卡西姆的\n沙漠军团！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "a6d9cf3d816f88f8b16f3d5294b74e2b2d08feceefeaeef3ce9cb19723504d38",
    "reason": ""
   },
   {
@@ -43161,6 +44110,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "23-7:goal",
+   "resource": "SCENARIO/23-7.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국의 방어요새를 격파!\n",
+   "source_sha256": "a949174b0b3803ee136502fe3006c3955531f1d448077fd0e8d2cf3006b2617d",
+   "target": "击破帝国的防御要塞！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "a949174b0b3803ee136502fe3006c3955531f1d448077fd0e8d2cf3006b2617d",
    "reason": ""
   },
   {
@@ -44204,6 +45166,19 @@
    "reason": ""
   },
   {
+   "id": "25-1:goal",
+   "resource": "SCENARIO/25-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국황가의 비역을 발견\n\n",
+   "source_sha256": "5054251729bd70f58fb13c736595e97e538a5c4977f97329a762930ee69a1d5c",
+   "target": "发现帝国皇家的秘境",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "5054251729bd70f58fb13c736595e97e538a5c4977f97329a762930ee69a1d5c",
+   "reason": ""
+  },
+  {
    "id": "25-1:001",
    "resource": "SCENARIO/25-1.SCE",
    "context": "speaker 0/18",
@@ -44591,6 +45566,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "25-5:goal",
+   "resource": "SCENARIO/25-5.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n13암흑신의 봉인해제\n\n",
+   "source_sha256": "64149055cad2b464f5aed930cd8ce6ce5eb1c6e15e7afd1a73c9f6dcbadeb8e1",
+   "target": "解除十三暗黑神的封印",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "64149055cad2b464f5aed930cd8ce6ce5eb1c6e15e7afd1a73c9f6dcbadeb8e1",
    "reason": ""
   },
   {
@@ -45569,6 +46557,19 @@
    "reason": ""
   },
   {
+   "id": "26-1:goal",
+   "resource": "SCENARIO/26-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n한조의 격파\n\n",
+   "source_sha256": "9409632beb904b49a17069114763b58cc584c98085d5654880cb7779bb5411ff",
+   "target": "击破半藏",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "9409632beb904b49a17069114763b58cc584c98085d5654880cb7779bb5411ff",
+   "reason": ""
+  },
+  {
    "id": "26-1:001",
    "resource": "SCENARIO/26-1.SCE",
    "context": "speaker 0/18",
@@ -45972,6 +46973,19 @@
    "reason": ""
   },
   {
+   "id": "26-2:goal",
+   "resource": "SCENARIO/26-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n아가시를 격파\n\n",
+   "source_sha256": "63827c2e2f04f89d8343fef7717a38a4586a6254b3d86d9a651f22542d07b13f",
+   "target": "击破阿加西",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "63827c2e2f04f89d8343fef7717a38a4586a6254b3d86d9a651f22542d07b13f",
+   "reason": ""
+  },
+  {
    "id": "26-2:001",
    "resource": "SCENARIO/26-2.SCE",
    "context": "speaker 0/18",
@@ -46203,6 +47217,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "26-3:goal",
+   "resource": "SCENARIO/26-3.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n카슈타르의 격파\n",
+   "source_sha256": "717295b48e291e745dc7f5e5c35f1283ced48f36cbb76e0d960e270d91626bd7",
+   "target": "击破卡什塔尔",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "717295b48e291e745dc7f5e5c35f1283ced48f36cbb76e0d960e270d91626bd7",
    "reason": ""
   },
   {
@@ -46934,6 +47961,19 @@
    "reason": ""
   },
   {
+   "id": "26-6:goal",
+   "resource": "SCENARIO/26-6.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n이루스를 격파하고 \n비쉬누를 설득한다.\n",
+   "source_sha256": "e4a5d6923fb6be1ea95d7b646556bf0e3bae06a2bf4d68f1d783c2918dad19a9",
+   "target": "击破伊鲁斯，\n说服毗湿奴",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "e4a5d6923fb6be1ea95d7b646556bf0e3bae06a2bf4d68f1d783c2918dad19a9",
+   "reason": ""
+  },
+  {
    "id": "26-6:001",
    "resource": "SCENARIO/26-6.SCE",
    "context": "speaker 0/101",
@@ -47441,6 +48481,19 @@
    "reason": ""
   },
   {
+   "id": "27-1:goal",
+   "resource": "SCENARIO/27-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n커티스의 산적퇴치\n\n",
+   "source_sha256": "25de76224e48eea50f3a95f4888aa0b8434f3ff45ebe44c9046fe8079d655dd6",
+   "target": "击退柯蒂斯的山贼",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "25de76224e48eea50f3a95f4888aa0b8434f3ff45ebe44c9046fe8079d655dd6",
+   "reason": ""
+  },
+  {
    "id": "27-1:001",
    "resource": "SCENARIO/27-1.SCE",
    "context": "speaker 0/72",
@@ -47831,6 +48884,19 @@
    "reason": ""
   },
   {
+   "id": "27-2:goal",
+   "resource": "SCENARIO/27-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n산적소굴의 박멸!\n",
+   "source_sha256": "6dd3602fd67530645cc40a6910351cbafbd104a51ec587f2b7856b855d59a788",
+   "target": "剿灭山贼巢穴！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "6dd3602fd67530645cc40a6910351cbafbd104a51ec587f2b7856b855d59a788",
+   "reason": ""
+  },
+  {
    "id": "27-2:001",
    "resource": "SCENARIO/27-2.SCE",
    "context": "narration",
@@ -48130,6 +49196,19 @@
    "reason": ""
   },
   {
+   "id": "28-2:goal",
+   "resource": "SCENARIO/28-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국기마병단의 격퇴\n",
+   "source_sha256": "bf4bb2b220ce50f8d67b56c402e48f96b25bca3155f946d9ddc7eee4efa9a2cf",
+   "target": "击退帝国骑兵团",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "bf4bb2b220ce50f8d67b56c402e48f96b25bca3155f946d9ddc7eee4efa9a2cf",
+   "reason": ""
+  },
+  {
    "id": "28-2:001",
    "resource": "SCENARIO/28-2.SCE",
    "context": "speaker 0/106",
@@ -48166,6 +49245,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "28-3:goal",
+   "resource": "SCENARIO/28-3.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n칼스의 격퇴\n\n",
+   "source_sha256": "e1c959f235d6989a76ce20dbdd043fe3754c96c975e71fd7cdd2e0b3d710a25a",
+   "target": "击退卡尔斯",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "e1c959f235d6989a76ce20dbdd043fe3754c96c975e71fd7cdd2e0b3d710a25a",
    "reason": ""
   },
   {
@@ -48871,6 +49963,19 @@
    "reason": ""
   },
   {
+   "id": "29-0:goal",
+   "resource": "SCENARIO/29-0.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n사라를 구출하고 제국군\n을 격퇴\n",
+   "source_sha256": "303655a35a1831c466fdcd2be2b8372893368bbbce590d7002ba990625f6afa8",
+   "target": "救出萨拉，\n击退帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "303655a35a1831c466fdcd2be2b8372893368bbbce590d7002ba990625f6afa8",
+   "reason": ""
+  },
+  {
    "id": "29-0:001",
    "resource": "SCENARIO/29-0.SCE",
    "context": "narration",
@@ -49079,6 +50184,19 @@
    "reason": ""
   },
   {
+   "id": "29-2:goal",
+   "resource": "SCENARIO/29-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n원로원과 결탁한 제국군\n의 격퇴\n",
+   "source_sha256": "4cd50c79fa7bd9931396954185f541d694ee07993a8e79bcd64f5d07bdcc7f99",
+   "target": "击退勾结元老院的\n帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4cd50c79fa7bd9931396954185f541d694ee07993a8e79bcd64f5d07bdcc7f99",
+   "reason": ""
+  },
+  {
    "id": "29-2:001",
    "resource": "SCENARIO/29-2.SCE",
    "context": "speaker 2/3",
@@ -49154,6 +50272,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "29-4:goal",
+   "resource": "SCENARIO/29-4.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n비프로스트의 성채를 \n탈환\n",
+   "source_sha256": "fa378237a6b91c84e6a47848391f35c16d72891e50f6f960971cdf5349e64090",
+   "target": "夺回比弗罗斯特的城寨",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "fa378237a6b91c84e6a47848391f35c16d72891e50f6f960971cdf5349e64090",
    "reason": ""
   },
   {
@@ -49414,6 +50545,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "30-1:goal",
+   "resource": "SCENARIO/30-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n에리히의 수하들을 격퇴\n",
+   "source_sha256": "03a69ece263efab3076eebf5d395c38a6911215b54a5af5544900f1554a7ffc4",
+   "target": "击退埃里希的手下",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "03a69ece263efab3076eebf5d395c38a6911215b54a5af5544900f1554a7ffc4",
    "reason": ""
   },
   {
@@ -49846,6 +50990,19 @@
    "reason": ""
   },
   {
+   "id": "30-4:goal",
+   "resource": "SCENARIO/30-4.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n에리히의 포위망을 돌파\n하여 서쪽끝으로 탈출\n",
+   "source_sha256": "ff86263edb5c4343a74b84295113083028f682c994b3406f8241ceb58a34c42a",
+   "target": "突破埃里希的包围网，\n向西端脱离",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "ff86263edb5c4343a74b84295113083028f682c994b3406f8241ceb58a34c42a",
+   "reason": ""
+  },
+  {
    "id": "30-4:001",
    "resource": "SCENARIO/30-4.SCE",
    "context": "speaker 0/80",
@@ -49934,6 +51091,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "30-6:goal",
+   "resource": "SCENARIO/30-6.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n에리히의 격파!\n",
+   "source_sha256": "7c8ed4bdf220a64922555a7bf5b3a31243af8fabc4fbec65bc29692c4eb20575",
+   "target": "击破埃里希！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "7c8ed4bdf220a64922555a7bf5b3a31243af8fabc4fbec65bc29692c4eb20575",
    "reason": ""
   },
   {
@@ -50496,6 +51666,19 @@
    "reason": ""
   },
   {
+   "id": "31-1A:goal",
+   "resource": "SCENARIO/31-1A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n사라의 발키리대를 격파\n",
+   "source_sha256": "a42b63940645d3e3f6c24e5aee199015d84064f38938d3e1df98cb8640fa4ed4",
+   "target": "击破萨拉的女武神队",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "a42b63940645d3e3f6c24e5aee199015d84064f38938d3e1df98cb8640fa4ed4",
+   "reason": ""
+  },
+  {
    "id": "31-1A:001",
    "resource": "SCENARIO/31-1A.SCE",
    "context": "speaker 0/119",
@@ -50714,6 +51897,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "31-2:goal",
+   "resource": "SCENARIO/31-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n가라드군을 격퇴!\n",
+   "source_sha256": "0843b88c459632319770d46979e46e0ee0c92530b78fd6bb69d16dc51b9ef7eb",
+   "target": "击退加拉德军！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "0843b88c459632319770d46979e46e0ee0c92530b78fd6bb69d16dc51b9ef7eb",
    "reason": ""
   },
   {
@@ -51146,6 +52342,19 @@
    "reason": ""
   },
   {
+   "id": "33-1:goal",
+   "resource": "SCENARIO/33-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n지하감옥으로 통하는 \n계단의 발견\n",
+   "source_sha256": "399c9e5f54856479ebae0e90f5a6745a21ee56f77a1a21ef000e53370650a8d4",
+   "target": "发现通往地下监狱的\n楼梯",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "399c9e5f54856479ebae0e90f5a6745a21ee56f77a1a21ef000e53370650a8d4",
+   "reason": ""
+  },
+  {
    "id": "33-1:001",
    "resource": "SCENARIO/33-1.SCE",
    "context": "speaker 0/48",
@@ -51234,6 +52443,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "33-2:goal",
+   "resource": "SCENARIO/33-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n이올린의 구출\n\n",
+   "source_sha256": "bd00fbe9e949563ca246d7b7814435370ced5c0ecb2dc6514f4d876d1504d3ed",
+   "target": "救出伊奥琳",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "bd00fbe9e949563ca246d7b7814435370ced5c0ecb2dc6514f4d876d1504d3ed",
    "reason": ""
   },
   {
@@ -52537,6 +53759,19 @@
    "reason": ""
   },
   {
+   "id": "35-1:goal",
+   "resource": "SCENARIO/35-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n펜드래건 공군의 괴멸\n",
+   "source_sha256": "6fc3f3e66fa80d30f98a0fea09d1528d9d68a894698efb7820a3127cfec35fab",
+   "target": "歼灭潘德拉贡空军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "6fc3f3e66fa80d30f98a0fea09d1528d9d68a894698efb7820a3127cfec35fab",
+   "reason": ""
+  },
+  {
    "id": "35-1:001",
    "resource": "SCENARIO/35-1.SCE",
    "context": "speaker 0/2",
@@ -52638,6 +53873,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "35-2:goal",
+   "resource": "SCENARIO/35-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "실버애로우 지상군의\n무력화!\n",
+   "source_sha256": "4c3675a7c7722463cfd0a94b0b1865563cc2ac13edde39bf1b6f4c550c3b5498",
+   "target": "使银箭地面部队\n丧失战力！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "4c3675a7c7722463cfd0a94b0b1865563cc2ac13edde39bf1b6f4c550c3b5498",
    "reason": ""
   },
   {
@@ -53135,6 +54383,19 @@
    "reason": ""
   },
   {
+   "id": "36-1:goal",
+   "resource": "SCENARIO/36-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n적의 별동대를 격파!\n",
+   "source_sha256": "6c3cfebb8c6b42a10d920d4e489fec43ff43c595cbc44138fcc47a3b52b9624c",
+   "target": "击破敌方别动队！",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "6c3cfebb8c6b42a10d920d4e489fec43ff43c595cbc44138fcc47a3b52b9624c",
+   "reason": ""
+  },
+  {
    "id": "36-1:001",
    "resource": "SCENARIO/36-1.SCE",
    "context": "speaker 0/29",
@@ -53236,6 +54497,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "36-2:goal",
+   "resource": "SCENARIO/36-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n실버애로우 해군의 격멸\n",
+   "source_sha256": "bf7738e59bf2b15321a6cb969f52673565ea2c38bceb1f0ccbbc4ba811c5425a",
+   "target": "歼灭银箭海军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "bf7738e59bf2b15321a6cb969f52673565ea2c38bceb1f0ccbbc4ba811c5425a",
    "reason": ""
   },
   {
@@ -55397,6 +56671,19 @@
    "reason": ""
   },
   {
+   "id": "39-1:goal",
+   "resource": "SCENARIO/39-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n썬더둠요새의 방어\n",
+   "source_sha256": "bde7112cd0e82acf2c700392bcb7bc4babc7057a2250e77e4374c06b6665b2d0",
+   "target": "防守雷霆堡要塞",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "bde7112cd0e82acf2c700392bcb7bc4babc7057a2250e77e4374c06b6665b2d0",
+   "reason": ""
+  },
+  {
    "id": "39-1:001",
    "resource": "SCENARIO/39-1.SCE",
    "context": "speaker 0/7",
@@ -55579,6 +56866,19 @@
    "reason": ""
   },
   {
+   "id": "39-3:goal",
+   "resource": "SCENARIO/39-3.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n제국군의 격파\n",
+   "source_sha256": "390a3ed5e269fb2fa3346d21e73405a7ebd5cb287039891cf3bb4b4e276efd41",
+   "target": "击破帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "390a3ed5e269fb2fa3346d21e73405a7ebd5cb287039891cf3bb4b4e276efd41",
+   "reason": ""
+  },
+  {
    "id": "39-3:001",
    "resource": "SCENARIO/39-3.SCE",
    "context": "speaker 2/1",
@@ -55641,6 +56941,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "39-3A:goal",
+   "resource": "SCENARIO/39-3A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n흑태자의 격파\n",
+   "source_sha256": "d19206075b1058944bcd918566d40ffcf90cb4c1269a68a4670711f747743f0e",
+   "target": "击破黑太子",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "d19206075b1058944bcd918566d40ffcf90cb4c1269a68a4670711f747743f0e",
    "reason": ""
   },
   {
@@ -55800,6 +57113,19 @@
    "reason": ""
   },
   {
+   "id": "41-1:goal",
+   "resource": "SCENARIO/41-1.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n해적의 격멸\n",
+   "source_sha256": "01612cac2f5468177c46c28a54e432d88a46db38b4487c1763825e0a6ac442ed",
+   "target": "歼灭海盗",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "01612cac2f5468177c46c28a54e432d88a46db38b4487c1763825e0a6ac442ed",
+   "reason": ""
+  },
+  {
    "id": "41-1:001",
    "resource": "SCENARIO/41-1.SCE",
    "context": "speaker 0/18",
@@ -55862,6 +57188,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "41-2:goal",
+   "resource": "SCENARIO/41-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n4천왕함대의 격멸\n",
+   "source_sha256": "3fda21532d2f5eada0f561ac8c793dbe4d468f9502ee5f4bda51e23f4364befa",
+   "target": "歼灭四天王舰队",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "3fda21532d2f5eada0f561ac8c793dbe4d468f9502ee5f4bda51e23f4364befa",
    "reason": ""
   },
   {
@@ -56476,6 +57815,19 @@
    "reason": ""
   },
   {
+   "id": "42-0A:goal",
+   "resource": "SCENARIO/42-0A.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n폭풍도 상륙작전\n",
+   "source_sha256": "cac0c9f068d92eef9b9bc09c680052b1496e022f2ee97c3bf2ad8dcd836c7300",
+   "target": "登陆风暴岛作战",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "cac0c9f068d92eef9b9bc09c680052b1496e022f2ee97c3bf2ad8dcd836c7300",
+   "reason": ""
+  },
+  {
    "id": "42-0A:001",
    "resource": "SCENARIO/42-0A.SCE",
    "context": "speaker 0/103",
@@ -56941,6 +58293,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "42-0B:goal",
+   "resource": "SCENARIO/42-0B.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n베라딘의 제국군을 격멸\n",
+   "source_sha256": "2ac9a1589de70efe3355186cd078b809bcb24574d5870dc112910e5c0681b46b",
+   "target": "歼灭贝拉丁的帝国军",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "2ac9a1589de70efe3355186cd078b809bcb24574d5870dc112910e5c0681b46b",
    "reason": ""
   },
   {
@@ -59713,6 +61078,19 @@
    "reason": ""
   },
   {
+   "id": "43-2:goal",
+   "resource": "SCENARIO/43-2.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n12주신의 격파\n",
+   "source_sha256": "2adc5043320b1e20c7f83e2dc7785137b78951b0df6d3d4784c8c20185288e6e",
+   "target": "击破十二主神",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "2adc5043320b1e20c7f83e2dc7785137b78951b0df6d3d4784c8c20185288e6e",
+   "reason": ""
+  },
+  {
    "id": "43-2:001",
    "resource": "SCENARIO/43-2.SCE",
    "context": "narration",
@@ -60181,6 +61559,19 @@
    "reason": ""
   },
   {
+   "id": "43-4:goal",
+   "resource": "SCENARIO/43-4.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n그리마들의 격파 \n\n",
+   "source_sha256": "b66bc0269b138a8b5f59e739058f515ac01c321ba08aca7c9d103abd868ba598",
+   "target": "击破格里马",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "b66bc0269b138a8b5f59e739058f515ac01c321ba08aca7c9d103abd868ba598",
+   "reason": ""
+  },
+  {
    "id": "43-4:001",
    "resource": "SCENARIO/43-4.SCE",
    "context": "speaker 0/18",
@@ -60347,6 +61738,19 @@
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
+   "reason": ""
+  },
+  {
+   "id": "43-4B:goal",
+   "resource": "SCENARIO/43-4B.SCE",
+   "context": "battle goal",
+   "text_role": "other",
+   "source": "\n베라딘의 격파\n",
+   "source_sha256": "33b79159863a567c5a3eeecc41fa1b070e3c4b3a6c18192ec64baee7ed6378df",
+   "target": "击破贝拉丁",
+   "disposition": "translated",
+   "review": "needs_review",
+   "review_source_sha256": "33b79159863a567c5a3eeecc41fa1b070e3c4b3a6c18192ec64baee7ed6378df",
    "reason": ""
   },
   {

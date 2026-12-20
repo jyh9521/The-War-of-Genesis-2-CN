@@ -7914,7 +7914,7 @@
    "text_role": "other",
    "source": "[ 시나리오 조건 ] \n",
    "source_sha256": "3744045cd9ee435b62339b3ca429c9998b7d2ccd4d5a63dc4ba4735f30bcbe4c",
-   "target": "[ 剧情条件 ] \n",
+   "target": "[ 胜利条件 ] \n",
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,

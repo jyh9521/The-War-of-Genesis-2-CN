@@ -20,6 +20,7 @@ import catalog as C
 HEADER = [8, 8, 10, 7, 7, 8, 8, 11, 7, 5, 5, 5]
 BLOB_LIMIT = 0xFA00
 MAX_BYTES = {0x02: 100, 0x73: 191}
+GOAL, GOAL_SIZE, GOAL_WIDTH = 0xE1, 168, 24   # fixed field; half-width columns of its window
 WIDTH, LINES = 32, 3          # dialogue box: half-width columns, rows
 NO_START = '，。、！？：；）》」』”’…·～'
 NO_END = '（《「『“‘'
@@ -116,11 +117,26 @@ def files(root):
     return sorted(glob.glob(os.path.join(root, '*.SCE')), key=lambda f: [(isinstance(x, str), x) for x in key(f)])
 
 
+def goal(d):
+    return d[GOAL:GOAL + GOAL_SIZE].split(b'\0')[0].decode('johab')
+
+
+def put_goal(d, e, errors):
+    text = '\n' + e['target'].strip('\n') + '\n'
+    raw = C.gb(text)
+    if len(raw) >= GOAL_SIZE or any(len(C.gb(x)) > GOAL_WIDTH for x in text.split('\n')) or text.count('\n') > 6:
+        errors.append(f"{e['id']}: goal does not fit")
+    return d[:GOAL] + raw.ljust(GOAL_SIZE, b'\0')[:GOAL_SIZE] + d[GOAL + GOAL_SIZE:]
+
+
 def extract(root, cat):
     out = []
     for f in files(root):
         name, n = os.path.basename(f), 0
-        for si, sec in enumerate(sections(open(f, 'rb').read())):
+        d = open(f, 'rb').read()
+        if goal(d):
+            out.append(C.entry(name[:-4] + ':goal', 'SCENARIO/' + name, 'battle goal', 'other', goal(d)))
+        for si, sec in enumerate(sections(d)):
             for _, body in events(sec, HEADER[si]):
                 for k, op, raw in texts(body or b''):
                     n += 1
@@ -152,6 +168,14 @@ def build(root, cat, out):
     for f in files(root):
         d = open(f, 'rb').read()
         name, n, blob, ends = os.path.basename(f), 0, b'', []
+        e = by.get(name[:-4] + ':goal')
+        if goal(d) != (e['source'] if e else ''):
+            raise SystemExit(name + ': battle goal does not match')
+        if e:
+            total += 1
+            if e['disposition'] == 'translated':
+                d = put_goal(d, e, errors)
+                done += 1
         for si, sec in enumerate(sections(d)):
             for h, body in events(sec, HEADER[si]):
                 if body is not None:
