@@ -2551,6 +2551,406 @@
      ]
     }
    ]
+  },
+  {
+   "id": "CHP.EXE:0x89d42",
+   "file": "CHP.EXE",
+   "address": "0x89d42",
+   "source": "EXIT",
+   "target": "退出",
+   "source_sha256": "7a1d6cf15f735433d0cf0df0d928f60aaf8514d313dfd6cabc6863bb8ec006ea",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      4,
+      3,
+      25,
+      6
+     ],
+     "by": [
+      25,
+      0
+     ]
+    },
+    {
+     "size": 10,
+     "gap": 2,
+     "center": [
+      30,
+      5
+     ],
+     "fill": [
+      184,
+      112,
+      116
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHP.EXE:0x89a90",
+   "file": "CHP.EXE",
+   "address": "0x89a90",
+   "source": "MORE",
+   "target": "更多",
+   "source_sha256": "3df845c9b7750cdf996d9682108f0b4fed2c16aba80180c702d155bdb27ce346",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      4,
+      3,
+      25,
+      6
+     ],
+     "by": [
+      25,
+      0
+     ]
+    },
+    {
+     "size": 10,
+     "gap": 2,
+     "center": [
+      30,
+      5
+     ],
+     "fill": [
+      184,
+      112,
+      116
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHP.EXE:0x7e5c0",
+   "file": "CHP.EXE",
+   "address": "0x7e5c0",
+   "source": "TITLE",
+   "target": "标题",
+   "source_sha256": "cde215bdcea051ba0cb8a348a7a76a5d4365e39975fc83143de84abe58e9ba52",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      14,
+      3,
+      19,
+      9
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      23,
+      7
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHP.EXE:0x7eb9c",
+   "file": "CHP.EXE",
+   "address": "0x7eb9c",
+   "source": "SAVE",
+   "target": "存档",
+   "source_sha256": "e1ca311be69e510713d6bc2583c8410f09c729b9e3a92458b1cb83aa0680f209",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      10,
+      20,
+      18,
+      7
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      19,
+      22
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHP.EXE:0x7f178",
+   "file": "CHP.EXE",
+   "address": "0x7f178",
+   "source": "LOAD",
+   "target": "读档",
+   "source_sha256": "444c9963273eebea26df21d872fef3ff2675b92ded2096e45a4ed9f34e22d848",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      16,
+      20,
+      18,
+      7
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      24,
+      22
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PACK.EXE:0x7c4d2",
+   "file": "PACK.EXE",
+   "address": "0x7c4d2",
+   "source": "EXIT",
+   "target": "退出",
+   "source_sha256": "7a1d6cf15f735433d0cf0df0d928f60aaf8514d313dfd6cabc6863bb8ec006ea",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      4,
+      3,
+      25,
+      6
+     ],
+     "by": [
+      25,
+      0
+     ]
+    },
+    {
+     "size": 10,
+     "gap": 2,
+     "center": [
+      30,
+      5
+     ],
+     "fill": [
+      184,
+      112,
+      116
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PACK.EXE:0x7c220",
+   "file": "PACK.EXE",
+   "address": "0x7c220",
+   "source": "MORE",
+   "target": "更多",
+   "source_sha256": "3df845c9b7750cdf996d9682108f0b4fed2c16aba80180c702d155bdb27ce346",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      4,
+      3,
+      25,
+      6
+     ],
+     "by": [
+      25,
+      0
+     ]
+    },
+    {
+     "size": 10,
+     "gap": 2,
+     "center": [
+      30,
+      5
+     ],
+     "fill": [
+      184,
+      112,
+      116
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PACK.EXE:0x7b08c",
+   "file": "PACK.EXE",
+   "address": "0x7b08c",
+   "source": "TITLE",
+   "target": "标题",
+   "source_sha256": "cde215bdcea051ba0cb8a348a7a76a5d4365e39975fc83143de84abe58e9ba52",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      14,
+      3,
+      19,
+      9
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      23,
+      7
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PACK.EXE:0x7b668",
+   "file": "PACK.EXE",
+   "address": "0x7b668",
+   "source": "SAVE",
+   "target": "存档",
+   "source_sha256": "e1ca311be69e510713d6bc2583c8410f09c729b9e3a92458b1cb83aa0680f209",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      10,
+      20,
+      18,
+      7
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      19,
+      22
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PACK.EXE:0x7bc44",
+   "file": "PACK.EXE",
+   "address": "0x7bc44",
+   "source": "LOAD",
+   "target": "读档",
+   "source_sha256": "444c9963273eebea26df21d872fef3ff2675b92ded2096e45a4ed9f34e22d848",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      16,
+      20,
+      18,
+      7
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      24,
+      22
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
   }
  ]
 }

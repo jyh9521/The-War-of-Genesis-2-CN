@@ -1,5 +1,7 @@
 """Redraw the text inside sprite and PCX images from the recipe images.json.
 
+Pressed buttons are bitmaps inside the executables: `address` locates them, and
+only pixels that are already opaque are changed, so the size stays the same.
 Every entry names one text: file, frame (sprites only), source text, target
 text and the SHA-256 of the original pixels, so a different original is
 refused.  Steps:
@@ -19,6 +21,7 @@ Usage: image_text.py build <original_dir> <images.json> <out_dir>
 """
 import hashlib, json, os, struct, sys
 import sprite
+from le import LE
 from make_font import load_small, load_hex
 
 FONT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'third_party', 'GameHanFont', 'dist')
@@ -30,6 +33,7 @@ class Canvas:
     def __init__(self, w, h, px, palette):
         self.w, self.h, self.px, self.pal = w, h, px, palette
         self.cache = {}
+        self.fixed = False      # True: transparent pixels must stay transparent
 
     def index(self, rgb):
         rgb = tuple(rgb)
@@ -55,7 +59,8 @@ def load_pcx(data):
             p += 1
         else:
             out.append(b)
-    pal = [tuple(data[-768 + 3 * i:-765 + 3 * i]) for i in range(256)]
+    pal = data[-768:]
+    pal = [tuple(pal[3 * i:3 * i + 3]) for i in range(256)]
     return w, h, bytes(out), pal
 
 
@@ -175,7 +180,7 @@ def draw(cv, text, s):
         under.update({(x + i, y + j): s['outline'] for x, y in m
                       for i in (-1, 0, 1) for j in (-1, 0, 1) if s.get('corners', True) or not (i and j)})
     for p, c in under.items():
-        if p not in m:
+        if p not in m and (p in cv.px or not cv.fixed):
             put(cv, p, c, s)
     fill = s['fill'] if isinstance(s['fill'][0], list) else [s['fill']]
     for x, y in m:
@@ -196,6 +201,28 @@ def digest(cv, rect=None):
 
 def sprite_canvas(f, pal):
     return Canvas(f['w'], f['h'], {(p % sprite.SCREEN, p // sprite.SCREEN): b for p, b in f['pix'].items()}, pal)
+
+
+def exe_bitmap(le, va):
+    """(width, height, {(x, y): file offset}) of a sprite body stored at va."""
+    n, = struct.unpack('<H', le.read(va, 2))
+    va, pos, where = va + 2, 0, {}
+    for _ in range(n):
+        skip, dw, by = struct.unpack('<HBB', le.read(va, 4))
+        va, pos = va + 4, pos + skip
+        for i in range(dw * 4 + by):
+            where[pos % sprite.SCREEN, pos // sprite.SCREEN] = le.va_to_file(va + i)
+            pos += 1
+        va += dw * 4 + by
+    return max(x for x, _ in where) + 1, max(y for _, y in where) + 1, where
+
+
+def exe_canvas(root, name, data, address):
+    w, h, where = exe_bitmap(LE(os.path.join(root, name)), int(address, 16))
+    pal = load_pcx(open(os.path.join(root, 'STATUS.PCX'), 'rb').read())[3]
+    cv = Canvas(w, h, {p: data[o] for p, o in where.items()}, pal)
+    cv.fixed = True
+    return cv, where
 
 
 def apply(e, cv):
@@ -237,6 +264,21 @@ def build(root, path, out, refresh=False):
                 apply(e, cv)
             new = save_pcx(data, bytes(cv.px[x, y] for y in range(h) for x in range(w)), w)
             assert load_pcx(new)[2] == bytes(cv.px[x, y] for y in range(h) for x in range(w))
+        elif name.endswith('.EXE'):
+            patched = os.path.join(out, name) if out else ''
+            new = bytearray(open(patched, 'rb').read() if os.path.exists(patched) else data)
+            for e in items:
+                cv, where = exe_canvas(root, name, data, e['address'])
+                if refresh:
+                    e['source_sha256'] = digest(cv)
+                check(e, cv)
+                apply(e, cv)
+                if cv.px.keys() != where.keys():
+                    raise SystemExit(e['id'] + ': text leaves the button')
+                for p, o in where.items():
+                    if new[o] != data[o]:
+                        raise SystemExit(e['id'] + ': bytes already changed by another step')
+                    new[o] = cv.px[p]
         else:
             frames, pal, changed = sprite.frames(data), sprite_palette(root), {}
             for e in items:
@@ -272,7 +314,10 @@ def sheet(root, path, built, png, zoom=3):
                     im = Image.new('RGB', (rw, rh))
                     im.putdata([pal[px[(y + j) * w + x + i]] for j in range(rh) for i in range(rw)])
                 else:
-                    cv = sprite_canvas(sprite.frames(data)[e['frame']], sprite_palette(root))
+                    if name.endswith('.EXE'):
+                        cv, _ = exe_canvas(root, name, data, e['address'])
+                    else:
+                        cv = sprite_canvas(sprite.frames(data)[e['frame']], sprite_palette(root))
                     im = Image.new('RGB', (cv.w, cv.h), (90, 0, 90))
                     for p, b in cv.px.items():
                         im.putpixel(p, cv.pal[b])
