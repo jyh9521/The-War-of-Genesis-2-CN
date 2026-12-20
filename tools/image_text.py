@@ -295,6 +295,7 @@ def build(root, path, out, refresh=False):
             assert all(a['pix'] == changed.get(i, b)['pix'] for i, (a, b) in enumerate(zip(sprite.frames(new), frames)))
         n += len(items)
         if not refresh:
+            os.makedirs(os.path.dirname(os.path.join(out, name)), exist_ok=True)
             open(os.path.join(out, name), 'wb').write(new)
     return n
 

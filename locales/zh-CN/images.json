@@ -2951,6 +2951,902 @@
      ]
     }
    ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#0",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 0,
+   "source": "Staff",
+   "target": "制作人员",
+   "source_sha256": "f49093e81db3a3a94b0f89c8fc5b7ca1f8dfb351f6e94df045a82c02785da0d3",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      41,
+      19
+     ]
+    },
+    {
+     "grow_frame": [
+      14,
+      0,
+      14,
+      0
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      34,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#1",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 1,
+   "source": "Executive Producer",
+   "target": "执行制作人",
+   "source_sha256": "340a15d043a826b91fbfb6106930867433b085c600ab31814fdbe08fa030d1b2",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      190,
+      14
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      92,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#2",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 2,
+   "source": "Producer",
+   "target": "制作人",
+   "source_sha256": "f2223c23529995a5a9b45f4fcc2937dde5d3a6d4d18293e5b54e3d9e2e47b125",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      162,
+      14
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      77,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#3",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 3,
+   "source": "Game Designers",
+   "target": "游戏设计",
+   "source_sha256": "fa1a9e67d081364ba0640cd09077747426aa8200cc322679a0f3905ab1b3bbd1",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      178,
+      19
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      83,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#4",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 4,
+   "source": "Battle Programmer",
+   "target": "战斗程序",
+   "source_sha256": "ac945871561a667b4845e874300a22e1363f1fc36fbe8bbb4a8c1ec8e07fef90",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      227,
+      18
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      77,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#5",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 5,
+   "source": "Field & Town Programmer",
+   "target": "地图与城镇程序",
+   "source_sha256": "d7975c3e40a116e0de0f344a526e79df5d3800cad0aea0d1db90b90719a82fae",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      231,
+      19
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      107,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#6",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 6,
+   "source": "Sound & Openning Programmer",
+   "target": "音效与片头程序",
+   "source_sha256": "6cf04d3e199df053c320ae2cf2e1f35251a3722f8cca09288edd22e3bc65d235",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      267,
+      19
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      129,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#7",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 7,
+   "source": "Effects Programmer",
+   "target": "特效程序",
+   "source_sha256": "e82458e5869323bde9dc9ae26e6ecd735338ed3c46032849e03cec9f56daebed",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      224,
+      19
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      81,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#8",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 8,
+   "source": "Artists",
+   "target": "美术",
+   "source_sha256": "12690421b4edbd2ffa82fe78046fb0c55721a83196a44487b097bb6a0ad5cd65",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      182,
+      14
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      81,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#9",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 9,
+   "source": "Map Designers",
+   "target": "地图设计",
+   "source_sha256": "17b8f0e291023f38a039129170aeaff3c28faed133a96b620b4314901fcf812b",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      151,
+      18
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      69,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#10",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 10,
+   "source": "Character Illustrator",
+   "target": "人物插画",
+   "source_sha256": "abd08541e4a6298c74bfdfc3c50a6785948204ee3a218f3aef5c16f8a12c0236",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      220,
+      14
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      83,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#11",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 11,
+   "source": "Visual Producer",
+   "target": "影像制作",
+   "source_sha256": "0636e94d720af2269776e89cf7a65f9b9fd249db20742c5167812ce9e7da36a3",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      238,
+      14
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      61,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#12",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 12,
+   "source": "Music Composer",
+   "target": "作曲",
+   "source_sha256": "705d4ac524aa389e28f3ace55db4a34d3f458ab70a6d9a25d682f5eeb5f71fe7",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      217,
+      19
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      64,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#13",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 13,
+   "source": "Main Theme Vocal",
+   "target": "主题曲演唱",
+   "source_sha256": "44e27175786c7b8ea67663d76d3ab7632e967048c7050d9a313382737715d233",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      237,
+      14
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      73,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#14",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 14,
+   "source": "Assistants",
+   "target": "协助",
+   "source_sha256": "ab2a5c2318821924534a88538e2daad73ac058223ace2f993077d158b8e58bae",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      175,
+      14
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      76,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#15",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 15,
+   "source": "Testers",
+   "target": "测试",
+   "source_sha256": "b77812e46824de9343866fce492d84406ddeeb9cf0bc035a5726c8c9e5087eea",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      185,
+      13
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      86,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#16",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 16,
+   "source": "Testers",
+   "target": "测试",
+   "source_sha256": "c31a6360441305986befec02f0c82c7acd96b92f4b9d1ca6c43d71e8bfdb395f",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      179,
+      13
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      83,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#17",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 17,
+   "source": "Testers",
+   "target": "测试",
+   "source_sha256": "b3c0a8fd87190b0b0af3fa4842d864677e1fbf2827f2d8440f2df6fe963bbff9",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      161,
+      13
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      78,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#18",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 18,
+   "source": "Testers",
+   "target": "测试",
+   "source_sha256": "6af405e2aff3bb0d55ce81cc54d5bd26c52c0ddebff100cb712cb057c6f4a9b6",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      171,
+      13
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      79,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#19",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 19,
+   "source": "Testers",
+   "target": "测试",
+   "source_sha256": "8e243f389cc6bb53d056a03b8dc18edd2ea1ce36d420a18e8ce7366e659ce4c0",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      177,
+      13
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      88,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#20",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 20,
+   "source": "Testers",
+   "target": "测试",
+   "source_sha256": "5b5367e27a1acebb21274479483eed7b04a29a70136453c88479d6533a7eae52",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      165,
+      13
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      78,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#21",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 21,
+   "source": "Special Thanks to",
+   "target": "特别鸣谢",
+   "source_sha256": "31482ed0aa46be508924edeaa23a6a2b6dc30348a19e75c35e6922dc5ac95169",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      215,
+      19
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      78,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#22",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 22,
+   "source": "Directed by",
+   "target": "导演",
+   "source_sha256": "a6ba92873ab995ff4c720046d2dd04ab142d94c3e3dca175e4aa434465591f43",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      222,
+      18
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      45,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CHAPDATA/STAFF.SPR#23",
+   "file": "CHAPDATA/STAFF.SPR",
+   "frame": 23,
+   "source": "Presented by",
+   "target": "出品",
+   "source_sha256": "c613ed4125ae5580741886b44f5ed5a1f567a64428c211d7522f6416faa1f9a0",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      199,
+      13
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      101,
+      9
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
   }
  ]
 }
