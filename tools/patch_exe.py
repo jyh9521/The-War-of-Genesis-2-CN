@@ -58,6 +58,15 @@ PROFILES = {
         reads=[(0x14e8c, 0x1400), (0x14ea8, 0xb00), (0x14eb9, 0xe00)]),
 }
 
+# Development checks left in the retail game: each prints a debug line and waits
+# for a key.  The je that skips the check becomes a jmp to the same target.
+DEBUG_STOPS = {
+    'COMBATII.EXE': [
+        (0x29181, '7430', 'eb30'),    # the unit already has a weapon attribute
+        (0x11d7a, '7413', 'eb13'),    # a unit slot is still in use when a battle loads
+    ],
+}
+
 ks = keystone.Ks(keystone.KS_ARCH_X86, keystone.KS_MODE_32)
 
 
@@ -161,6 +170,11 @@ def patch(path, out):
 
     # 6. small text, positions and widths
     patch_ui.apply(p, name, ks, font_va, prof['font_fix'][1])
+
+    # 7. leftover debug stops
+    for va, old, new in DEBUG_STOPS.get(name, []):
+        p.expect(va, old)
+        p.write(va, bytes.fromhex(new))
 
     with open(out, 'wb') as f:
         f.write(p.buf)

@@ -16,5 +16,8 @@
 | GC-010 | 后续章节没有在游戏内跑过 | open | medium | unknown | 换行、溢出和流程都需要实测 |
 | GC-011 | 退出等按钮按下后变回英文 | fix_pending_verification | low | localization | 按下状态的图片在 `CHP.EXE` 和 `PACK.EXE` 里 |
 | GC-012 | 任务说明里的战斗目标是韩文编码，显示为乱码 | fix_pending_verification | medium | localization | 文字在 SCE 文件头，共 108 条 |
+| GC-013 | 给已有武器属性的角色再附魔时，出现怪异文字并卡住，按 ESC 才继续 | fix_pending_verification | high | original_game | 原版留下的调试停顿，已跳过；模拟器中 36 种属性组合都不再等待按键 |
+| GC-014 | 有玩家报告用范戴克施放阳光魔法后卡死 | open | high | original_game | 没有复现。阳光和治愈之风的动画在模拟器里都能正常结束，没有越界写入；施法流程的代码里没有找到原因 |
+| GC-015 | 有玩家报告太阳神殿一战，半藏撤退、雾散之后花屏，无法继续 | open | high | original_game | 没有复现。场景是 6-7B；切换天气和调色板的代码里没有找到原因，需要出问题前的存档 |
 
 新问题按这些字段补充：章节和场景、复现步骤、预期和实际结果、提交号、原版是否相同。
