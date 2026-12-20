@@ -72,10 +72,13 @@ def main(orig, patched, cue, dbzip, out):
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             with z.open(i) as s, open(dst, 'wb') as d:
                 shutil.copyfileobj(s, d)
-    rel_cue = os.path.relpath(cue, out)
+    write_launcher(out, os.path.relpath(cue, out))
+    print('ready:', os.path.abspath(out))
+
+
+def write_launcher(out, rel_cue):
     open(os.path.join(out, 'genesis2.conf'), 'w', encoding='utf-8', newline='\r\n').write(CONF.format(cue=rel_cue))
     open(os.path.join(out, '开始游戏.bat'), 'w', encoding='ascii', newline='').write(BAT)
-    print('ready:', os.path.abspath(out))
 
 
 if __name__ == '__main__':

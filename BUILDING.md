@@ -31,13 +31,13 @@ python tools/build_play.py work/dos work/out "Original Game iso/Genesis2.cue" th
 
 `work/out` 每次都会清空重建，里面只有改动过的文件。`play` 是可以直接运行的文件夹，重复构建时保留其中的存档；构建前先退出游戏。
 
-## 打包
+## 打包硬盘版
 
 ```powershell
-python tools/package.py work/dos work/out "Original Game iso/Genesis2.cue" third_party/downloads/dosbox-staging-windows-x64-v0.83.1.zip dist/创世纪战2中文版.zip
+python tools/package.py work/dos work/out "Original Game iso/Genesis2.cue" third_party/downloads/dosbox-staging-windows-x64-v0.83.1.zip dist/创世纪战2中文版-硬盘版.zip
 ```
 
-压缩包里包含光盘镜像，解压到别处也能直接运行；不含 `play` 里的存档。因为带有游戏文件，只供持有原版的人自己使用，不要上传或公开分发。`dist` 不进入 Git。
+需要 PATH 里有 ffmpeg，用来把光盘音乐转成 Ogg Vorbis。压缩包解压后不再需要光盘镜像，也不含 `play` 里的存档。里面有完整的游戏文件，只供持有原版的人自己使用，不要上传或公开分发。`dist` 不进入 Git。
 
 ## 检查
 

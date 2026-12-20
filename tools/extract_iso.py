@@ -63,8 +63,7 @@ def walk(iso, lba, size, path, out):
                 w.write(iso.read(esize))
             print(f'{p}\t{esize}\tlba={elba}')
 
-if __name__ == '__main__':
-    bin_path, iso_path, out = sys.argv[1:4]
+def extract(bin_path, iso_path, out):
     sectors = (16 * 60 + 4) * 75 + 16  # track 02 starts at 16:04:16
     bin_to_iso(bin_path, iso_path, sectors)
     with open(iso_path, 'rb') as iso:
@@ -75,3 +74,7 @@ if __name__ == '__main__':
         size, = struct.unpack_from('<I', root, 10)
         os.makedirs(out, exist_ok=True)
         walk(iso, lba, size, '', out)
+
+
+if __name__ == '__main__':
+    extract(*sys.argv[1:4])
