@@ -1,0 +1,11 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.sh text eol=lf
+*.bin binary
+*.zip binary
+*.hex text eol=lf
+*.tsv text eol=lf
+*.txt text eol=lf
+third_party/** -text

@@ -1,0 +1,42 @@
+"""Build every localized game file from the original install and the catalogs.
+
+Usage: build_all.py <original_dir> <NEWHAN.FNT (localized)> <out_dir>
+"""
+import glob, os, shutil, subprocess, sys
+
+TOOLS = os.path.dirname(os.path.abspath(__file__))
+CAT = os.path.join(os.path.dirname(TOOLS), 'locales', 'zh-CN', 'catalog')
+
+
+def run(tool, *args):
+    subprocess.run([sys.executable, os.path.join(TOOLS, tool), *args], check=True)
+
+
+def cat(name):
+    return os.path.join(CAT, name + '.json')
+
+
+def main(orig, font, out):
+    if os.path.abspath(out) == os.path.abspath(orig):
+        raise SystemExit('output must not be the original directory')
+    shutil.rmtree(out, ignore_errors=True)
+    os.makedirs(out)
+    o = lambda *p: os.path.join(orig, *p)
+    t = lambda *p: os.path.join(out, *p)
+    shutil.copyfile(font, t('NEWHAN.FNT'))
+    run('patch_exe.py', orig, out)
+    run('exe_strings.py', 'build', orig, cat('exe'), out)
+    run('talk_tbl.py', 'build', o('TALK.TBL'), cat('talk'), t('TALK.TBL'))
+    run('names.py', 'items', cat('names'), o('ITEM.DAT'), t('ITEM.DAT'))
+    run('names.py', 'units', cat('names'), o('BLACKBOX.DEF'), out)
+    run('names.py', 'units', cat('names'), o('CSTLDATA'), t('CSTLDATA'))
+    run('sce_text.py', 'build', o('SCENARIO'), cat('sce'), t('SCENARIO'))
+    run('names.py', 'units', cat('names'), t('SCENARIO'), t('SCENARIO'))
+    for d in ('CSTLDATA', 'SCENARIO'):
+        for f in glob.glob(t(d, '*')):
+            if not os.path.isfile(o(d, os.path.basename(f))):
+                raise SystemExit('unexpected file: ' + f)
+
+
+if __name__ == '__main__':
+    main(*sys.argv[1:4])
