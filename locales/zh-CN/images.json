@@ -1,0 +1,2556 @@
+{
+ "schema_version": 1,
+ "locale": "zh-CN",
+ "images": [
+  {
+   "id": "ETC.ICO#8",
+   "file": "ETC.ICO",
+   "frame": 8,
+   "source": "Player Phase",
+   "target": "我方回合",
+   "source_sha256": "0cc2655765a05a3bfa104404b5bdfff744dc9d2a2656978edb5fc892c27d8e11",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      100,
+      17
+     ]
+    },
+    {
+     "grow_frame": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      47,
+      8
+     ],
+     "fill": [
+      [
+       252,
+       240,
+       160
+      ],
+      [
+       252,
+       220,
+       120
+      ],
+      [
+       250,
+       190,
+       80
+      ]
+     ],
+     "outline": [
+      40,
+      60,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ETC.ICO#9",
+   "file": "ETC.ICO",
+   "frame": 9,
+   "source": "Waiting...",
+   "target": "等待中",
+   "source_sha256": "ab26ef18042bf80f150bfec996b4441a5e98c5107af1e83f40015e5a7f747910",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      71,
+      17
+     ]
+    },
+    {
+     "grow_frame": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      31,
+      8
+     ],
+     "fill": [
+      [
+       252,
+       240,
+       160
+      ],
+      [
+       252,
+       220,
+       120
+      ],
+      [
+       250,
+       190,
+       80
+      ]
+     ],
+     "outline": [
+      40,
+      60,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ETC.ICO#10",
+   "file": "ETC.ICO",
+   "frame": 10,
+   "source": "AI Phase",
+   "target": "电脑回合",
+   "source_sha256": "9c0ba2580176791c4b59f8ae68688d0491cf72bc2cae28903a1d4d6397f1a30f",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      66,
+      14
+     ]
+    },
+    {
+     "grow_frame": [
+      1,
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      34,
+      8
+     ],
+     "fill": [
+      [
+       252,
+       240,
+       160
+      ],
+      [
+       252,
+       220,
+       120
+      ],
+      [
+       250,
+       190,
+       80
+      ]
+     ],
+     "outline": [
+      40,
+      60,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "id": "FRAME.SYB#4",
+   "file": "FRAME.SYB",
+   "frame": 4,
+   "source": "AUTO",
+   "target": "自动",
+   "source_sha256": "1b7bf7147a2896b107c1ca908cb3f0023f30b4a4d18a58aeb8aae8c04c78c8b1",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      14,
+      6,
+      44,
+      15
+     ]
+    },
+    {
+     "size": 12,
+     "center": [
+      35,
+      13
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      40,
+      60,
+      80
+     ],
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "id": "FRAME.SYB#14",
+   "file": "FRAME.SYB",
+   "frame": 14,
+   "source": "P MORALE E",
+   "target": "士气",
+   "source_sha256": "9a5c31de874cd7d2a988ccddce83d02fbd82f8407d64fb6a820206c949d02c36",
+   "review": "needs_review",
+   "steps": [
+    {
+     "grow_frame": [
+      0,
+      0,
+      0,
+      8
+     ]
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      23,
+      0,
+      6,
+      4
+     ],
+     "luma": [
+      120,
+      255
+     ],
+     "pad": 0
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      143,
+      0,
+      28,
+      4
+     ],
+     "luma": [
+      120,
+      255
+     ],
+     "pad": 0
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      288,
+      0,
+      6,
+      4
+     ],
+     "luma": [
+      120,
+      255
+     ],
+     "pad": 0
+    },
+    {
+     "size": 10,
+     "center": [
+      157,
+      5
+     ],
+     "fill": [
+      252,
+      220,
+      110
+     ],
+     "outline": [
+      12,
+      12,
+      20
+     ]
+    },
+    {
+     "text": "我",
+     "size": 10,
+     "center": [
+      23,
+      5
+     ],
+     "fill": [
+      252,
+      220,
+      110
+     ],
+     "outline": [
+      12,
+      12,
+      20
+     ]
+    },
+    {
+     "text": "敌",
+     "size": 10,
+     "center": [
+      290,
+      5
+     ],
+     "fill": [
+      252,
+      220,
+      110
+     ],
+     "outline": [
+      12,
+      12,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "id": "AI_CTRL.ICO#52",
+   "file": "AI_CTRL.ICO",
+   "frame": 52,
+   "source": "Ai END",
+   "target": "结束",
+   "source_sha256": "b06a4284cf3bc6bb072dd9f6860c51597c7b43bff2d40b86db616492d8547502",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      3,
+      12,
+      17,
+      6
+     ]
+    },
+    {
+     "grow_frame": [
+      1,
+      0,
+      2,
+      6
+     ]
+    },
+    {
+     "size": 10,
+     "center": [
+      12,
+      17
+     ],
+     "fill": [
+      [
+       230,
+       230,
+       240
+      ],
+      [
+       200,
+       205,
+       225
+      ]
+     ],
+     "outline": [
+      40,
+      40,
+      90
+     ],
+     "corners": false
+    }
+   ]
+  },
+  {
+   "id": "AI_CTRL.ICO#53",
+   "file": "AI_CTRL.ICO",
+   "frame": 53,
+   "source": "Ai END",
+   "target": "结束",
+   "source_sha256": "6b50b3e5fc26177c4de54996e943e55c69352edfd429871f1ee800ce1ebaefd7",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      3,
+      15,
+      17,
+      6
+     ]
+    },
+    {
+     "grow_frame": [
+      1,
+      0,
+      2,
+      6
+     ]
+    },
+    {
+     "size": 10,
+     "center": [
+      12,
+      20
+     ],
+     "fill": [
+      [
+       230,
+       230,
+       240
+      ],
+      [
+       200,
+       205,
+       225
+      ]
+     ],
+     "outline": [
+      40,
+      40,
+      90
+     ],
+     "corners": false
+    }
+   ]
+  },
+  {
+   "id": "AI_CTRL.ICO#54",
+   "file": "AI_CTRL.ICO",
+   "frame": 54,
+   "source": "Ai END",
+   "target": "结束",
+   "source_sha256": "7b8150fd75c50ccb6a16f7659178cb8ea03e9f83c3ecffd239037a90a030a3db",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      3,
+      14,
+      17,
+      6
+     ]
+    },
+    {
+     "grow_frame": [
+      1,
+      0,
+      2,
+      6
+     ]
+    },
+    {
+     "size": 10,
+     "center": [
+      12,
+      19
+     ],
+     "fill": [
+      [
+       230,
+       230,
+       240
+      ],
+      [
+       200,
+       205,
+       225
+      ]
+     ],
+     "outline": [
+      40,
+      40,
+      90
+     ],
+     "corners": false
+    }
+   ]
+  },
+  {
+   "id": "AI_CTRL.ICO#55",
+   "file": "AI_CTRL.ICO",
+   "frame": 55,
+   "source": "Ai END",
+   "target": "结束",
+   "source_sha256": "b06a4284cf3bc6bb072dd9f6860c51597c7b43bff2d40b86db616492d8547502",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      3,
+      12,
+      17,
+      6
+     ]
+    },
+    {
+     "grow_frame": [
+      1,
+      0,
+      2,
+      6
+     ]
+    },
+    {
+     "size": 10,
+     "center": [
+      12,
+      17
+     ],
+     "fill": [
+      [
+       230,
+       230,
+       240
+      ],
+      [
+       200,
+       205,
+       225
+      ]
+     ],
+     "outline": [
+      40,
+      40,
+      90
+     ],
+     "corners": false
+    }
+   ]
+  },
+  {
+   "id": "MAINRING.ICO#28",
+   "file": "MAINRING.ICO",
+   "frame": 28,
+   "source": "SKILL",
+   "target": "技能",
+   "source_sha256": "0b8463b70e0f93c52a68949a380a6d48147c19b405606e216a4b7fe4f37f1371",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      24,
+      8
+     ]
+    },
+    {
+     "grow_frame": [
+      0,
+      2,
+      0,
+      2
+     ]
+    },
+    {
+     "size": 10,
+     "center": [
+      12,
+      6
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       220,
+       252,
+       190
+      ],
+      [
+       150,
+       230,
+       110
+      ]
+     ],
+     "outline": [
+      30,
+      100,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MAINRING.ICO#29",
+   "file": "MAINRING.ICO",
+   "frame": 29,
+   "source": "SKILL",
+   "target": "技能",
+   "source_sha256": "d6555ab8f9544855cd2b7e6582531765a6e13bb0bcf37c7f101b4c238da993db",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      24,
+      11
+     ]
+    },
+    {
+     "grow_frame": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "size": 10,
+     "center": [
+      12,
+      6
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       220,
+       252,
+       190
+      ],
+      [
+       150,
+       230,
+       110
+      ]
+     ],
+     "outline": [
+      30,
+      100,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MAINRING.ICO#30",
+   "file": "MAINRING.ICO",
+   "frame": 30,
+   "source": "SKILL",
+   "target": "技能",
+   "source_sha256": "ab72ac0996191403525a51a59b50524017a52e59cf31b33456a02c1d546f1488",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      24,
+      9
+     ]
+    },
+    {
+     "grow_frame": [
+      0,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "size": 10,
+     "center": [
+      12,
+      6
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       220,
+       252,
+       190
+      ],
+      [
+       150,
+       230,
+       110
+      ]
+     ],
+     "outline": [
+      30,
+      100,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MAINRING.ICO#31",
+   "file": "MAINRING.ICO",
+   "frame": 31,
+   "source": "SKILL",
+   "target": "技能",
+   "source_sha256": "0b8463b70e0f93c52a68949a380a6d48147c19b405606e216a4b7fe4f37f1371",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      24,
+      8
+     ]
+    },
+    {
+     "grow_frame": [
+      0,
+      2,
+      0,
+      2
+     ]
+    },
+    {
+     "size": 10,
+     "center": [
+      12,
+      6
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       220,
+       252,
+       190
+      ],
+      [
+       150,
+       230,
+       110
+      ]
+     ],
+     "outline": [
+      30,
+      100,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G2MSG.SYB#1",
+   "file": "G2MSG.SYB",
+   "frame": 1,
+   "source": "Now Loading....",
+   "target": "正在读取",
+   "source_sha256": "a7a33dff9f71e0470643f9bfc9feb8248192dc5b9859d6a843fc36ff3b9eb453",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      109,
+      16
+     ]
+    },
+    {
+     "grow_frame": [
+      0,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "size": 16,
+     "center": [
+      36,
+      8
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       235,
+       240,
+       240
+      ],
+      [
+       200,
+       210,
+       210
+      ]
+     ],
+     "outline": [
+      50,
+      70,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G2MSG.SYB#3",
+   "file": "G2MSG.SYB",
+   "frame": 3,
+   "source": "Congratulations!",
+   "target": "战斗胜利！",
+   "source_sha256": "5a5116701f3efcf427b90719f2f30525197e59699dd8cc7a0ea1a09629713d39",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      187,
+      28
+     ]
+    },
+    {
+     "size": 12,
+     "scale": 2,
+     "center": [
+      93,
+      13
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       235,
+       240,
+       240
+      ],
+      [
+       200,
+       210,
+       210
+      ]
+     ],
+     "outline": [
+      50,
+      70,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G2MSG.SYB#4",
+   "file": "G2MSG.SYB",
+   "frame": 4,
+   "source": "You Defeated...",
+   "target": "战斗失败……",
+   "source_sha256": "6b03e08f086b0ce965dc1fc5a38f6a256827f94161d0b446f7be330130b6b23f",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      156,
+      28
+     ]
+    },
+    {
+     "size": 12,
+     "scale": 2,
+     "center": [
+      78,
+      13
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       235,
+       240,
+       240
+      ],
+      [
+       200,
+       210,
+       210
+      ]
+     ],
+     "outline": [
+      50,
+      70,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MENUSTAT.SYB#0",
+   "file": "MENUSTAT.SYB",
+   "frame": 0,
+   "source": "Option",
+   "target": "选项",
+   "source_sha256": "32ce56e0f00e8e5e3caf6673a3fbb0cc849318b42fcb7a3a6bdac3ad73722a27",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      18,
+      1,
+      92,
+      29
+     ],
+     "luma": [
+      95,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 12,
+     "scale": 2,
+     "gap": 4,
+     "center": [
+      63,
+      15
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       235,
+       240,
+       240
+      ],
+      [
+       200,
+       210,
+       210
+      ]
+     ],
+     "shadow": [
+      30,
+      24,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MENUSTAT.SYB#1",
+   "file": "MENUSTAT.SYB",
+   "frame": 1,
+   "source": "MISSION",
+   "target": "任务",
+   "source_sha256": "6dda40d0891a0c6a4e6fcb7b6e683acfbf80b63d08d87c59c769544ba0811a32",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      1,
+      7,
+      21,
+      8
+     ],
+     "luma": [
+      80,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      11,
+      11
+     ],
+     "fill": [
+      200,
+      205,
+      215
+     ],
+     "shadow": [
+      30,
+      24,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MENUSTAT.SYB#2",
+   "file": "MENUSTAT.SYB",
+   "frame": 2,
+   "source": "MISSION",
+   "target": "任务",
+   "source_sha256": "aea149e7961b33c1b020439fd062ab8a5bb0088dd508cb609bc0581c1d86804a",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      1,
+      7,
+      21,
+      8
+     ],
+     "luma": [
+      80,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      11,
+      11
+     ],
+     "fill": [
+      220,
+      225,
+      235
+     ],
+     "shadow": [
+      30,
+      24,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MENUSTAT.SYB#23",
+   "file": "MENUSTAT.SYB",
+   "frame": 23,
+   "source": "TITLE",
+   "target": "标题",
+   "source_sha256": "1e1e8043c69b8e36419e9f370be06e95d833f59fe12c652858722628d928c574",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      2,
+      11,
+      19,
+      8
+     ],
+     "luma": [
+      80,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      11,
+      15
+     ],
+     "fill": [
+      200,
+      205,
+      215
+     ],
+     "shadow": [
+      30,
+      24,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MENUSTAT.SYB#24",
+   "file": "MENUSTAT.SYB",
+   "frame": 24,
+   "source": "TITLE",
+   "target": "标题",
+   "source_sha256": "1cd5c429fa0fe09b5fd8db1ffae9438e6dacc9c03c45babf5d60303a4ae6303e",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      2,
+      11,
+      19,
+      8
+     ],
+     "luma": [
+      80,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      11,
+      15
+     ],
+     "fill": [
+      168,
+      176,
+      188
+     ],
+     "shadow": [
+      30,
+      24,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MENUSTAT.SYB#37",
+   "file": "MENUSTAT.SYB",
+   "frame": 37,
+   "source": "Status",
+   "target": "状态",
+   "source_sha256": "9e4f19b1909576122c4be93f4ff3b375446db86463ecdc56b0f857e8d30f791b",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      26,
+      2,
+      94,
+      27
+     ],
+     "luma": [
+      95,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 12,
+     "scale": 2,
+     "gap": 4,
+     "center": [
+      72,
+      15
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       235,
+       240,
+       240
+      ],
+      [
+       200,
+       210,
+       210
+      ]
+     ],
+     "shadow": [
+      30,
+      24,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MENUSTAT.SYB#39",
+   "file": "MENUSTAT.SYB",
+   "frame": 39,
+   "source": "MORE",
+   "target": "更多",
+   "source_sha256": "2b38893bd2c09bce67bac5714750e7fc65e43d768239c46a0b1f7833d659eb6e",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      18,
+      5,
+      46,
+      13
+     ]
+    },
+    {
+     "size": 12,
+     "center": [
+      40,
+      11
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "outline": [
+      40,
+      60,
+      80
+     ],
+     "gap": 2
+    }
+   ]
+  },
+  {
+   "id": "MENUSTAT.SYB#40",
+   "file": "MENUSTAT.SYB",
+   "frame": 40,
+   "source": "Special attack / Magic",
+   "target": "必杀技",
+   "source_sha256": "3a0c1148d235d4071976ee93fa03296b0c16ba673522d6d9658aadd02fc0ecae",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      0,
+      136,
+      17
+     ]
+    },
+    {
+     "mode": "clear",
+     "rect": [
+      0,
+      138,
+      56,
+      16
+     ]
+    },
+    {
+     "size": 16,
+     "at": [
+      2,
+      1
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       235,
+       240,
+       240
+      ],
+      [
+       200,
+       210,
+       210
+      ]
+     ],
+     "outline": [
+      50,
+      70,
+      70
+     ]
+    },
+    {
+     "text": "魔法",
+     "size": 16,
+     "at": [
+      2,
+      138
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       235,
+       240,
+       240
+      ],
+      [
+       200,
+       210,
+       210
+      ]
+     ],
+     "outline": [
+      50,
+      70,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CC.PCX:Class Change",
+   "file": "CC.PCX",
+   "region": [
+    3,
+    150,
+    74,
+    12
+   ],
+   "source": "Class Change",
+   "target": "转职",
+   "source_sha256": "4059dfe43879625532ada5c4fda87ef7a5acdbb6f6987d43357316a086e936c5",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      3,
+      150,
+      74,
+      12
+     ],
+     "luma": [
+      125,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      3,
+      150,
+      74,
+      12
+     ],
+     "luma": [
+      0,
+      18
+     ],
+     "pad": 0
+    },
+    {
+     "size": 12,
+     "gap": 3,
+     "center": [
+      40,
+      155
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CC.PCX:Character Select",
+   "file": "CC.PCX",
+   "region": [
+    105,
+    150,
+    106,
+    12
+   ],
+   "source": "Character Select",
+   "target": "角色选择",
+   "source_sha256": "c8955706567ffc954249185d1e9abc8b0eb9b02e810d7f7251d9d912cebaf851",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      105,
+      150,
+      106,
+      12
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      105,
+      150,
+      106,
+      12
+     ],
+     "luma": [
+      0,
+      18
+     ],
+     "pad": 0
+    },
+    {
+     "size": 12,
+     "gap": 3,
+     "center": [
+      160,
+      155
+     ],
+     "fill": [
+      245,
+      190,
+      190
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CC.PCX:Equipment",
+   "file": "CC.PCX",
+   "region": [
+    245,
+    150,
+    66,
+    12
+   ],
+   "source": "Equipment",
+   "target": "装备",
+   "source_sha256": "949be6a90ac68e9c44bb9cd0597abb72b9623db462239048be8be53522943ef2",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      245,
+      150,
+      66,
+      12
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      245,
+      150,
+      66,
+      12
+     ],
+     "luma": [
+      0,
+      18
+     ],
+     "pad": 0
+    },
+    {
+     "size": 12,
+     "gap": 3,
+     "center": [
+      279,
+      155
+     ],
+     "fill": [
+      245,
+      190,
+      190
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "CC.PCX:EXIT",
+   "file": "CC.PCX",
+   "region": [
+    252,
+    187,
+    58,
+    10
+   ],
+   "source": "EXIT",
+   "target": "退出",
+   "source_sha256": "49f279bc54076846fe4c76a65efcd4b20c6d2e1ba5f66367b8f9f1a6886fbba9",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      256,
+      189,
+      24,
+      7
+     ],
+     "by": [
+      25,
+      0
+     ]
+    },
+    {
+     "size": 10,
+     "gap": 2,
+     "center": [
+      281,
+      192
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "STATUS.PCX:Class Change",
+   "file": "STATUS.PCX",
+   "region": [
+    3,
+    150,
+    74,
+    12
+   ],
+   "source": "Class Change",
+   "target": "转职",
+   "source_sha256": "8c1eed6f10f6666b97d3bd431df45f8af65deef7af959febd6ad50b14314bf38",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      3,
+      150,
+      74,
+      12
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      3,
+      150,
+      74,
+      12
+     ],
+     "luma": [
+      0,
+      18
+     ],
+     "pad": 0
+    },
+    {
+     "size": 12,
+     "gap": 3,
+     "center": [
+      40,
+      155
+     ],
+     "fill": [
+      245,
+      190,
+      190
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "STATUS.PCX:Character Select",
+   "file": "STATUS.PCX",
+   "region": [
+    105,
+    150,
+    106,
+    12
+   ],
+   "source": "Character Select",
+   "target": "角色选择",
+   "source_sha256": "40523785fda96389610d99666a0b0369be38a71031649e7bfe2d59c20fae50f4",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      105,
+      150,
+      106,
+      12
+     ],
+     "luma": [
+      125,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      105,
+      150,
+      106,
+      12
+     ],
+     "luma": [
+      0,
+      18
+     ],
+     "pad": 0
+    },
+    {
+     "size": 12,
+     "gap": 3,
+     "center": [
+      160,
+      155
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "STATUS.PCX:Equipment",
+   "file": "STATUS.PCX",
+   "region": [
+    245,
+    150,
+    66,
+    12
+   ],
+   "source": "Equipment",
+   "target": "装备",
+   "source_sha256": "949be6a90ac68e9c44bb9cd0597abb72b9623db462239048be8be53522943ef2",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      245,
+      150,
+      66,
+      12
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      245,
+      150,
+      66,
+      12
+     ],
+     "luma": [
+      0,
+      18
+     ],
+     "pad": 0
+    },
+    {
+     "size": 12,
+     "gap": 3,
+     "center": [
+      279,
+      155
+     ],
+     "fill": [
+      245,
+      190,
+      190
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "STATUS.PCX:EXIT",
+   "file": "STATUS.PCX",
+   "region": [
+    252,
+    187,
+    58,
+    10
+   ],
+   "source": "EXIT",
+   "target": "退出",
+   "source_sha256": "49f279bc54076846fe4c76a65efcd4b20c6d2e1ba5f66367b8f9f1a6886fbba9",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      256,
+      189,
+      24,
+      7
+     ],
+     "by": [
+      25,
+      0
+     ]
+    },
+    {
+     "size": 10,
+     "gap": 2,
+     "center": [
+      281,
+      192
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EQUMENT.PCX:Class Change",
+   "file": "EQUMENT.PCX",
+   "region": [
+    3,
+    150,
+    74,
+    12
+   ],
+   "source": "Class Change",
+   "target": "转职",
+   "source_sha256": "8c1eed6f10f6666b97d3bd431df45f8af65deef7af959febd6ad50b14314bf38",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      3,
+      150,
+      74,
+      12
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      3,
+      150,
+      74,
+      12
+     ],
+     "luma": [
+      0,
+      18
+     ],
+     "pad": 0
+    },
+    {
+     "size": 12,
+     "gap": 3,
+     "center": [
+      40,
+      155
+     ],
+     "fill": [
+      245,
+      190,
+      190
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EQUMENT.PCX:Character Select",
+   "file": "EQUMENT.PCX",
+   "region": [
+    105,
+    150,
+    106,
+    12
+   ],
+   "source": "Character Select",
+   "target": "角色选择",
+   "source_sha256": "c8955706567ffc954249185d1e9abc8b0eb9b02e810d7f7251d9d912cebaf851",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      105,
+      150,
+      106,
+      12
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      105,
+      150,
+      106,
+      12
+     ],
+     "luma": [
+      0,
+      18
+     ],
+     "pad": 0
+    },
+    {
+     "size": 12,
+     "gap": 3,
+     "center": [
+      160,
+      155
+     ],
+     "fill": [
+      245,
+      190,
+      190
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EQUMENT.PCX:Equipment",
+   "file": "EQUMENT.PCX",
+   "region": [
+    245,
+    150,
+    66,
+    12
+   ],
+   "source": "Equipment",
+   "target": "装备",
+   "source_sha256": "5188faf2f7154e5d25c8477d45191558cc10bfff2ff39e5f6f5c1eabd342b963",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      245,
+      150,
+      66,
+      12
+     ],
+     "luma": [
+      125,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      245,
+      150,
+      66,
+      12
+     ],
+     "luma": [
+      0,
+      18
+     ],
+     "pad": 0
+    },
+    {
+     "size": 12,
+     "gap": 3,
+     "center": [
+      279,
+      155
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EQUMENT.PCX:EXIT",
+   "file": "EQUMENT.PCX",
+   "region": [
+    252,
+    187,
+    58,
+    10
+   ],
+   "source": "EXIT",
+   "target": "退出",
+   "source_sha256": "49f279bc54076846fe4c76a65efcd4b20c6d2e1ba5f66367b8f9f1a6886fbba9",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      256,
+      189,
+      24,
+      7
+     ],
+     "by": [
+      25,
+      0
+     ]
+    },
+    {
+     "size": 10,
+     "gap": 2,
+     "center": [
+      281,
+      192
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EQUMENT.PCX:MORE",
+   "file": "EQUMENT.PCX",
+   "region": [
+    96,
+    135,
+    57,
+    10
+   ],
+   "source": "MORE",
+   "target": "更多",
+   "source_sha256": "912889a9c497759053e962d4fbeb41ad1fc06449b588e97fa908281d67ba067a",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      99,
+      137,
+      25,
+      7
+     ],
+     "by": [
+      25,
+      0
+     ]
+    },
+    {
+     "size": 10,
+     "gap": 2,
+     "center": [
+      124,
+      140
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "STATUS.PCX:MORE",
+   "file": "STATUS.PCX",
+   "region": [
+    253,
+    135,
+    57,
+    10
+   ],
+   "source": "MORE",
+   "target": "更多",
+   "source_sha256": "912889a9c497759053e962d4fbeb41ad1fc06449b588e97fa908281d67ba067a",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      256,
+      137,
+      25,
+      7
+     ],
+     "by": [
+      25,
+      0
+     ]
+    },
+    {
+     "size": 10,
+     "gap": 2,
+     "center": [
+      281,
+      140
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OPTION.PCX:Option",
+   "file": "OPTION.PCX",
+   "region": [
+    94,
+    2,
+    132,
+    44
+   ],
+   "source": "Option",
+   "target": "选项",
+   "source_sha256": "a8e4c54968c27f343c3ebf175e367317b668866a820246c9a214c033d8f73215",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      96,
+      3,
+      128,
+      42
+     ],
+     "luma": [
+      95,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "mode": "grow",
+     "rect": [
+      96,
+      3,
+      128,
+      42
+     ],
+     "luma": [
+      0,
+      22
+     ],
+     "pad": 0
+    },
+    {
+     "size": 16,
+     "scale": 2,
+     "gap": 8,
+     "center": [
+      160,
+      23
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       235,
+       240,
+       240
+      ],
+      [
+       200,
+       210,
+       210
+      ]
+     ],
+     "shadow": [
+      20,
+      20,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OPTION.PCX:Speed",
+   "file": "OPTION.PCX",
+   "region": [
+    140,
+    56,
+    40,
+    13
+   ],
+   "source": "Speed",
+   "target": "速度",
+   "source_sha256": "375704f5eb48cbccb4c1f114578ad69941154792b947d078ce3b7638d55fb510",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      141,
+      57,
+      38,
+      11
+     ],
+     "luma": [
+      120,
+      255
+     ],
+     "pad": 2,
+     "by": [
+      0,
+      16
+     ]
+    },
+    {
+     "size": 12,
+     "gap": 2,
+     "center": [
+      160,
+      62
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      20,
+      30,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OPTION.PCX:BGM",
+   "file": "OPTION.PCX",
+   "region": [
+    140,
+    88,
+    40,
+    13
+   ],
+   "source": "BGM",
+   "target": "音乐",
+   "source_sha256": "cc13f7087feeb1489bced6dae6813124b12f318f23ff7cdf3ded12c5861e8269",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      141,
+      89,
+      38,
+      11
+     ],
+     "luma": [
+      120,
+      255
+     ],
+     "pad": 2,
+     "by": [
+      0,
+      16
+     ]
+    },
+    {
+     "size": 12,
+     "gap": 2,
+     "center": [
+      160,
+      94
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      20,
+      30,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OPTION.PCX:F/X",
+   "file": "OPTION.PCX",
+   "region": [
+    140,
+    120,
+    40,
+    13
+   ],
+   "source": "F/X",
+   "target": "音效",
+   "source_sha256": "a174a9e736abcee8304e382700e024e18745686c202ce4c84de3e4b6ee0d6521",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "clone",
+     "rect": [
+      141,
+      121,
+      38,
+      11
+     ],
+     "luma": [
+      120,
+      255
+     ],
+     "pad": 2,
+     "by": [
+      0,
+      16
+     ]
+    },
+    {
+     "size": 12,
+     "gap": 2,
+     "center": [
+      160,
+      126
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      20,
+      30,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OPTION.PCX:TITLE",
+   "file": "OPTION.PCX",
+   "region": [
+    259,
+    152,
+    23,
+    12
+   ],
+   "source": "TITLE",
+   "target": "标题",
+   "source_sha256": "4c928626984f0511e44e8523e397240ffa26126187b40078a83d4489450ff180",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      260,
+      153,
+      22,
+      10
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      270,
+      158
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OPTION.PCX:SAVE",
+   "file": "OPTION.PCX",
+   "region": [
+    102,
+    179,
+    24,
+    12
+   ],
+   "source": "SAVE",
+   "target": "存档",
+   "source_sha256": "b5b01bcdbbc0535fe30f65d37a95be1d5114c267357e886d4f03e298d594e8f1",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      104,
+      182,
+      20,
+      7
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      113,
+      185
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "OPTION.PCX:LOAD",
+   "file": "OPTION.PCX",
+   "region": [
+    200,
+    179,
+    24,
+    12
+   ],
+   "source": "LOAD",
+   "target": "读档",
+   "source_sha256": "222c1ab1d71fe3fd4c8889e5d4a3b70e13f498856bbff224f9831f82189a4e0f",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      203,
+      182,
+      20,
+      7
+     ],
+     "luma": [
+      130,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 10,
+     "center": [
+      212,
+      185
+     ],
+     "fill": [
+      252,
+      252,
+      252
+     ],
+     "shadow": [
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "NOWLOAD.PCX:Now Loading",
+   "file": "NOWLOAD.PCX",
+   "region": [
+    5,
+    176,
+    110,
+    22
+   ],
+   "source": "Now Loading...",
+   "target": "正在读取……",
+   "source_sha256": "e799a45d44ab1bd9b9d5b7b0b726051dffce769a015c628ffa8e69ea6f7f15cd",
+   "review": "needs_review",
+   "steps": [
+    {
+     "mode": "grow",
+     "rect": [
+      5,
+      177,
+      110,
+      20
+     ],
+     "luma": [
+      12,
+      255
+     ],
+     "pad": 1
+    },
+    {
+     "size": 16,
+     "at": [
+      8,
+      180
+     ],
+     "fill": [
+      [
+       252,
+       252,
+       252
+      ],
+      [
+       235,
+       240,
+       240
+      ],
+      [
+       200,
+       210,
+       210
+      ]
+     ],
+     "outline": [
+      30,
+      44,
+      44
+     ]
+    }
+   ]
+  }
+ ]
+}
