@@ -34,6 +34,8 @@ CHP = dict(
         (0x1f272, '83c704', '83c706'), (0x1f2e2, '83c604', '83c606'),
         # map locations: clickable 16 pixels around the icon, no two are closer than 34
         *[(va, '83f80e', '83f811') for va in (0x1f36a, 0x1f37e, 0x219c2, 0x219d6)],
+        # discard button in the equipment list: two characters instead of three
+        *[(va, '68e6000000', '68ea000000') for va in (0x32fb8, 0x3389b, 0x338cf)],
         # "days remaining": label around the number
         (0x231f2, '6a08', '6a24'), (0x231f6, 'babf000000', 'baba000000'), (0x23208, 'b823000000', 'b808000000'),
         # empty save slot: centre four characters; 127 is the largest positive operand of push imm8
@@ -70,6 +72,8 @@ PACK = dict(
         (0x2ed5e, '29f0', '01f0'), (0x2ed65, '01c0', '9090'),
         (0x334a2, '29c8', '01c8'), (0x334a9, '01c0', '9090'),
         (0x2f365, '6bd906', '6bd905'), (0x2f34e, '83c005', '83c008'), (0x2f36c, '83ea02', '83ea04'),
+        # shop buttons: two characters centred in the 60-pixel button
+        *[(va, '68e6000000', '68ea000000') for va in (0x33758, 0x3378b, 0x33fb1, 0x33ff7, 0x34b2f, 0x34b63)],
     ],
     retarget=[(0x521c7, 0x521c6)],
 )

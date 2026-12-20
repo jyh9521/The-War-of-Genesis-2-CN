@@ -24,5 +24,8 @@
 | GC-018 | 战斗剧情字幕没有居中 | fix_pending_verification | cosmetic | localization | 照搬了韩文的行首空格，现在按译文宽度重新计算 |
 | GC-019 | 大地图事件的对话框文字偏下 | fix_pending_verification | cosmetic | original_game | 没有说话人时第一行空着，正文上移 8 像素 |
 | GC-020 | 人物移动过快 | fix_pending_verification | medium | environment | 战斗走路和大地图移动降到约一半，战斗地图滚动加了帧率上限；城镇事件里的走动没有改 |
+| GC-021 | 商店的“卖出”和“丢弃”按钮显示为乱码 | fix_pending_verification | medium | localization | 提取文字时漏掉了这两条，已补上，并让文字在按钮里居中 |
+| GC-022 | 三把剑的名字带英文 Chry | fix_pending_verification | low | localization | 改为“克氏艾丽娜”等，是克里萨奥尔的简称 |
+| GC-023 | 战斗中习得魔法系等级或武器纹章时，系名和武器名是乱码 | fix_pending_verification | medium | localization | 11 个词存在程序代码段里，原来没有扫描这一段 |
 
 新问题按这些字段补充：章节和场景、复现步骤、预期和实际结果、提交号、原版是否相同。

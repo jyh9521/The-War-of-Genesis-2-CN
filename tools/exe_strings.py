@@ -1,6 +1,7 @@
 """In-place adapter for Korean strings stored in the data object of the LE
 executables.  A string is a NUL-delimited run that decodes as Johab and holds
-at least one Hangul syllable.  Targets are written as GB2312 in the same slot,
+at least one Hangul syllable.  Strings that directly follow a constant have no NUL
+in front; they are found through the references to them.  Targets are written as GB2312 in the same slot,
 padded with NUL; a target longer than the original slot is an error.
 English strings and fixed-width table cells are catalogued by hand: the catalog
 records the address and the slot size, and the original bytes are verified.
@@ -15,7 +16,8 @@ import catalog as C
 from le import LE
 
 EXES = ['CHP.EXE', 'PACK.EXE', 'COMBATII.EXE', 'TTL.EXE', 'SNDSETUP.EXE']
-PAT = re.compile(rb'(?<=\x00)(?:[\x84-\xd3][\x41-\x7e\x81-\xfe]|[\x20-\x7e\x0a\x0d])+(?=\x00)')
+TEXT = rb'(?:[\x84-\xd3][\x41-\x7e\x81-\xfe]|[\x20-\x7e\x0a\x0d])+(?=\x00)'
+PAT, REF = re.compile(rb'(?<=\x00)' + TEXT), re.compile(TEXT)
 
 
 def slot_size(e):
@@ -27,7 +29,14 @@ def scan(path):
     o = le.objs[1]
     # raw file bytes of the data object (strings never carry fixups)
     out = []
-    for m in PAT.finditer(bytes(le.mem[1][:o['vsize']])):
+    mem = bytes(le.mem[1][:o['vsize']])
+    found = list(PAT.finditer(mem))
+    covered = {i for m in found for i in range(*m.span())}
+    for t in sorted({f[1] - o['base'] for f in le.fixups}):
+        m = REF.match(mem, t) if 0 <= t < len(mem) and t not in covered else None
+        if m and len(re.findall('[가-힣]', m.group().decode('johab', 'ignore'))) >= 2:
+            found.append(m)
+    for m in sorted(found, key=lambda m: m.start()):
         s = m.group()
         try:
             t = s.decode('johab')
