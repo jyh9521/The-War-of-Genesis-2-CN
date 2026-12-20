@@ -15,6 +15,7 @@ import keystone
 
 sys.path.insert(0, os.path.dirname(__file__))
 from le import LE
+import patch_ui
 
 FONT_GLYPHS = 87 * 94
 FONT_SIZE = FONT_GLYPHS * 32          # 0x3FE40 bytes
@@ -104,7 +105,8 @@ def patch(path, out):
     o = le.objs[dobj]
     newoff = (o['vsize'] + 0xfff) & ~0xfff
     font_va = o['base'] + newoff
-    new_vsize = newoff + ((FONT_SIZE + 0xfff) & ~0xfff)
+    font_size = patch_ui.FONT_TOTAL if 'tail' in patch_ui.UI.get(name, {}) else FONT_SIZE
+    new_vsize = newoff + ((font_size + 0xfff) & ~0xfff)
 
     # 1. glyph lookup code at the start of the composition block
     p.expect(prof['entry'], prof['entry_orig'])
@@ -139,7 +141,7 @@ def patch(path, out):
     first = True
     for va, size in prof['reads']:
         p.expect(va, 'bb' + struct.pack('<I', size).hex())
-        p.write(va, b'\xbb' + struct.pack('<I', FONT_SIZE if first else 0))
+        p.write(va, b'\xbb' + struct.pack('<I', font_size if first else 0))
         first = False
 
     # 4. retarget the two fixups that pointed at the initial-jamo table
@@ -156,6 +158,9 @@ def patch(path, out):
     otab = le.h + struct.unpack_from('<I', d, le.h + 0x40)[0] + dobj * 24
     assert struct.unpack_from('<I', p.buf, otab)[0] == o['vsize']
     struct.pack_into('<I', p.buf, otab, new_vsize)
+
+    # 6. small text, positions and widths
+    patch_ui.apply(p, name, ks, font_va, prof['font_fix'][1])
 
     with open(out, 'wb') as f:
         f.write(p.buf)

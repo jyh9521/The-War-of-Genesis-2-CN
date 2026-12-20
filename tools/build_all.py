@@ -1,11 +1,12 @@
 """Build every localized game file from the original install and the catalogs.
 
-Usage: build_all.py <original_dir> <NEWHAN.FNT (localized)> <out_dir>
+Usage: build_all.py <original_dir> <out_dir>
 """
 import glob, os, shutil, subprocess, sys
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 CAT = os.path.join(os.path.dirname(TOOLS), 'locales', 'zh-CN', 'catalog')
+FONT = os.path.join(os.path.dirname(TOOLS), 'third_party', 'GameHanFont', 'dist')
 
 
 def run(tool, *args):
@@ -16,14 +17,15 @@ def cat(name):
     return os.path.join(CAT, name + '.json')
 
 
-def main(orig, font, out):
+def main(orig, out):
     if os.path.abspath(out) == os.path.abspath(orig):
         raise SystemExit('output must not be the original directory')
     shutil.rmtree(out, ignore_errors=True)
     os.makedirs(out)
     o = lambda *p: os.path.join(orig, *p)
     t = lambda *p: os.path.join(out, *p)
-    shutil.copyfile(font, t('NEWHAN.FNT'))
+    font = lambda n: os.path.join(FONT, n, f'GameHanFont-{n}.hex')
+    run('make_font.py', '--hex', font('16px-bold'), '--hex12', font('12px'), '--hex10', font('10px'), '-o', t('NEWHAN.FNT'))
     run('patch_exe.py', orig, out)
     run('exe_strings.py', 'build', orig, cat('exe'), out)
     run('talk_tbl.py', 'build', o('TALK.TBL'), cat('talk'), t('TALK.TBL'))
@@ -40,4 +42,4 @@ def main(orig, font, out):
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:3])

@@ -69,6 +69,9 @@ def build(exe_dir, cat_path, out_dir):
             raw = orig.read(va, n + 1)
             if len(want) > n or raw != want.ljust(n + 1, b'\0'):
                 raise SystemExit(f"{e['id']}: source changed")
+            moved = re.search(r'relocated to (0x[0-9a-f]+), slot (\d+) bytes', e['context'])
+            if moved:     # the layout patch points the code at the new address
+                va, n = int(moved[1], 16), int(moved[2])
             try:
                 b = C.gb(e['target'])
             except UnicodeEncodeError as ex:

@@ -1,10 +1,12 @@
 """Build the replacement NEWHAN.FNT: 87x94 GB2312 cells, 16x16, 32 bytes each,
 2 bytes per row, MSB = leftmost pixel (same bit layout as the original font).
+--hex12 and --hex10 append the small tables used by patch_ui.py: the same cells
+followed by ASCII 0x20-0x7F, 24 and 20 bytes per glyph.
 
 Sources:
   --hex FILE   GameHanFont .hex (or .hex.gz); used for release builds
   --ttf FILE   any TTF/TTC rendered with Pillow; for local experiments only
-Usage: make_font.py (--hex F | --ttf F [--size N]) -o NEWHAN.FNT [--preview out.png]
+Usage: make_font.py (--hex F | --ttf F [--size N]) -o NEWHAN.FNT [--hex12 F --hex10 F] [--preview out.png]
 """
 import argparse, gzip
 
@@ -19,6 +21,20 @@ def gb_char(i):
         return bytes([lead, trail]).decode('gb2312')
     except UnicodeDecodeError:
         return None
+
+
+def load_small(path, size):
+    """GameHanFont 10/12 pixel .hex: full width is 16 bits per row, half width 8."""
+    glyphs = {}
+    with open(path, encoding='ascii') as f:
+        for line in f:
+            cp, bits = line.strip().split(':')
+            data = bytes.fromhex(bits)
+            if len(data) == size:
+                data = b''.join(bytes([b, 0]) for b in data)
+            if len(data) == size * 2:
+                glyphs[int(cp, 16)] = data
+    return glyphs.get
 
 
 def load_hex(path):
@@ -56,21 +72,29 @@ def main():
     g.add_argument('--hex'); g.add_argument('--ttf')
     ap.add_argument('--size', type=int, default=16)
     ap.add_argument('-o', required=True)
+    ap.add_argument('--hex12')
+    ap.add_argument('--hex10')
     ap.add_argument('--preview')
     a = ap.parse_args()
     get = load_hex(a.hex) if a.hex else load_ttf(a.ttf, a.size)
     out = bytearray()
     missing = []
-    for i in range(ROWS * COLS):
-        ch = gb_char(i)
-        glyph = get(ord(ch)) if ch else None
-        if ch and glyph is None and ord(ch) in ALIASES:
-            glyph = get(ALIASES[ord(ch)])
-        if ch and glyph is None:
-            missing.append(ch)
-        out += glyph or bytes(32)
+
+    def table(get, size, extra):
+        for cp in [gb_char(i) for i in range(ROWS * COLS)] + extra:
+            glyph = get(ord(cp)) if cp else None
+            if cp and glyph is None and ord(cp) in ALIASES:
+                glyph = get(ALIASES[ord(cp)])
+            if cp and glyph is None:
+                missing.append(f'{size}:{cp}')
+            out.extend(glyph or bytes(size * 2))
+
+    table(get, 16, [])
+    for path, size in ((a.hex12, 12), (a.hex10, 10)):
+        if path:
+            table(load_small(path, size), size, [chr(c) for c in range(0x20, 0x7f)] + [None])
     open(a.o, 'wb').write(out)
-    print(f'{a.o}: {len(out)} bytes, {len(missing)} GB2312 chars without glyph')
+    print(f'{a.o}: {len(out)} bytes, {len(missing)} chars without glyph {missing}')
     if a.preview:
         from PIL import Image
         img = Image.new('L', (COLS * 17, 20 * 17), 255)

@@ -17,6 +17,10 @@ REVIEWED = {
     'COMBATII.EXE:077082': FRAGMENT,
     'COMBATII.EXE:07783f': 'bracketed label, not markup',
     'COMBATII.EXE:077e9c': 'bracketed label, not markup',
+    'COMBATII.EXE:078066': 'printf number after a label',
+    'COMBATII.EXE:07806d': 'printf number after a label',
+    'COMBATII.EXE:078074': 'printf number after a label',
+    'COMBATII.EXE:07807b': 'printf number after a label',
 }
 
 
