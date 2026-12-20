@@ -30,8 +30,14 @@ CHP = dict(
         (0x124b6, '6bd906', '6bd905'), (0x1249f, '83c005', '83c008'), (0x124bd, '83ea02', '83ea04'),
         # map labels: 12 pixels per character
         (0x1f272, '83c704', '83c706'), (0x1f2e2, '83c604', '83c606'),
+        # map locations: clickable 16 pixels around the icon, no two are closer than 34
+        *[(va, '83f80e', '83f811') for va in (0x1f36a, 0x1f37e, 0x219c2, 0x219d6)],
         # "days remaining": label around the number
         (0x231f2, '6a08', '6a24'), (0x231f6, 'babf000000', 'baba000000'), (0x23208, 'b823000000', 'b808000000'),
+        # empty save slot: centre four characters instead of nine letters
+        *[(va, '6a7d', '6a80') for va in (
+            0x16ba1, 0x16bc8, 0x16bef, 0x16c16, 0x16c40, 0x16fc7, 0x17088,
+            0x17215, 0x1723c, 0x17263, 0x1728a, 0x172b4, 0x175d6, 0x17697)],
     ],
     retarget=[(0x51de3, 0x51de2)],
 )
@@ -63,6 +69,9 @@ TTL = dict(
         # title menu: centre every line on x = 160
         (0x13813, '6a64', '6a70'), (0x13824, '6a64', '6a70'), (0x1383a, '6a5a', '6a70'), (0x1384e, '6a64', '6a70'),
         (0x138f5, 'bd64000000', 'bd70000000'), (0x13ac6, '6a5a', '6a70'), (0x13b1e, '6a5a', '6a70'),
+        # empty save slot
+        *[(va, '6a7d', '6a80') for va in (
+            0x130df, 0x1310b, 0x13137, 0x13163, 0x13192, 0x135c8, 0x136a1)],
     ],
 )
 UI = {'CHP.EXE': CHP, 'PACK.EXE': PACK, 'COMBATII.EXE': COMBATII, 'TTL.EXE': TTL}

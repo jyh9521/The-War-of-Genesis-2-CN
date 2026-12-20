@@ -35,7 +35,8 @@ def main(orig, out):
     run('names.py', 'events', cat('names'), o('CSTLDATA'), t('CSTLDATA'))
     run('sce_text.py', 'build', o('SCENARIO'), cat('sce'), t('SCENARIO'))
     run('names.py', 'units', cat('names'), t('SCENARIO'), t('SCENARIO'))
-    for d in ('CSTLDATA', 'SCENARIO'):
+    run('places.py', 'build', orig, cat('places'), out)
+    for d in ('CSTLDATA', 'CHAPDATA', 'SCENARIO'):
         for f in glob.glob(t(d, '*')):
             if not os.path.isfile(o(d, os.path.basename(f))):
                 raise SystemExit('unexpected file: ' + f)
