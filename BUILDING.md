@@ -41,6 +41,7 @@ python tools/emu_text.py work/out work/dos
 python tools/emu_ui.py work/out work/emu_ui.png
 python tools/image_text.py sheet work/dos locales/zh-CN/images.json work/out work/images.png
 python tools/inputs.py digest work/out
+python tools/intro.py verify work/disc/GENESIS2/SOFTMAX.FLI locales/zh-CN/intro.json play/game/SOFTMAX.FLI
 python tools/check_docs.py
 python tools/check_doc_voice.py
 ```

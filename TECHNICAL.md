@@ -22,7 +22,11 @@
 
 ## 图片文字
 
-`tools/image_text.py` 读取 `images.json`，核对原图像素的 SHA-256，去掉英文后用 GameHanFont 重写。精灵帧重新编码时保持原来的逐行记录结构，没有改动的帧逐字节照抄。
+大部分图片是单独的文件，按钮按下状态等少数图片直接存在 `CHP.EXE` 和 `PACK.EXE` 的数据里。`tools/image_text.py` 读取 `images.json`，核对原图像素的 SHA-256，去掉英文后用 GameHanFont 重写。精灵帧重新编码时保持原来的逐行记录结构，没有改动的帧逐字节照抄。
+
+## 开场动画
+
+`SOFTMAX.FLI` 是 FLIC 动画，逐帧只记录变化的像素。`tools/intro.py` 按 `intro.json` 解码有文字的帧，擦掉原字后用 GameHanFont 重写，再重新编码，其余帧照抄。原版动画在光盘上，但游戏会先找自己所在的文件夹，所以改好的文件放在 `play/game` 就能生效，不用改镜像。
 
 ## 背景音乐
 
