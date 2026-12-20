@@ -88,6 +88,9 @@ COMBATII = dict(
         # walking: timer ticks (175 Hz) for a step of 4 pixels
         (0x71115, '0500', '0a00'),
     ],
+    # spell names longer than the English original: moved to the unused end of long message slots
+    retarget=[(0x77442, 0x76f6c), (0x774ea, 0x76fce), (0x774f2, 0x7703e), (0x7749a, 0x76f8b),
+              (0x77608, 0x76f4b), (0x7760c, 0x76fad), (0x775fb, 0x77011), (0x775f7, 0x77ece)],
     hooks=[(0x4553e, 'e83d940100', 'scroll')],      # map scrolling had no frame limit
     extra='''
 scroll:

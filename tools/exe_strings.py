@@ -72,13 +72,15 @@ def build(exe_dir, cat_path, out_dir):
         buf = bytearray(le.data)
         orig = LE(os.path.join(exe_dir, name))
         cnt = 0
-        for e in by_exe.get(name, []):
+        # relocated strings last: some of them use the end of another slot
+        for e in sorted(by_exe.get(name, []), key=lambda e: 'relocated to' in e['context']):
             va = int(e['id'].split(':')[1], 16)
             n, want = slot_size(e), e['source'].encode('johab')
             raw = orig.read(va, n + 1)
             if len(want) > n or raw != want.ljust(n + 1, b'\0'):
                 raise SystemExit(f"{e['id']}: source changed")
             moved = re.search(r'relocated to (0x[0-9a-f]+), slot (\d+) bytes', e['context'])
+            slot = va - 1, va + n
             if moved:     # the layout patch points the code at the new address
                 va, n = int(moved[1], 16), int(moved[2])
             try:
@@ -89,6 +91,8 @@ def build(exe_dir, cat_path, out_dir):
                 raise SystemExit(f"{e['id']}: {len(b)} bytes > slot {n}: {e['target']}")
             off = le.va_to_file(va)
             assert le.va_to_file(va + n - 1) == off + n - 1
+            if moved and va not in range(*slot):
+                assert not any(buf[off - 1:off + n + 1]), e['id']
             buf[off:off + n] = b + b'\0' * (n - len(b))
             cnt += 1
         os.makedirs(out_dir, exist_ok=True)
