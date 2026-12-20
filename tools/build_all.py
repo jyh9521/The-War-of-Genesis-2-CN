@@ -20,6 +20,7 @@ def cat(name):
 def main(orig, out):
     if os.path.abspath(out) == os.path.abspath(orig):
         raise SystemExit('output must not be the original directory')
+    run('inputs.py', 'check', orig)
     shutil.rmtree(out, ignore_errors=True)
     os.makedirs(out)
     o = lambda *p: os.path.join(orig, *p)

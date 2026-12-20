@@ -1,0 +1,62 @@
+"""Synthetic checks for the game adapters; no original file is needed."""
+import os, struct, sys, unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import catalog, image_text, places, sprite
+
+
+def sprite_file(frames):
+    head = bytearray(0x80)
+    head[:len(sprite.MAGIC)] = sprite.MAGIC
+    struct.pack_into('<H', head, 0x42, len(frames))
+    return bytes(head) + b''.join(map(sprite.encode_frame, frames))
+
+
+class Sprite(unittest.TestCase):
+    frame = dict(w=5, h=2, x=-2, y=-1, pix={0: 9, 1: 8, 3: 7, 320: 1, 321: 2, 322: 3, 323: 4, 324: 5})
+
+    def test_round_trip(self):
+        data = sprite_file([self.frame])
+        f = sprite.frames(data)[0]
+        self.assertEqual({k: f[k] for k in self.frame}, self.frame)
+        self.assertEqual(sprite.rebuild(data, {}), data)
+        self.assertEqual(sprite.rebuild(data, {0: f}), data)
+
+    def test_transparent_tail_ends_the_row(self):
+        body = sprite.encode_frame(self.frame)
+        count, = struct.unpack_from('<H', body, 12)
+        self.assertEqual(count, 4)        # two runs, the empty tail, the second row
+
+    def test_other_frames_are_untouched(self):
+        other = dict(self.frame, pix={2: 6})
+        data = sprite_file([self.frame, other])
+        new = sprite.rebuild(data, {0: dict(self.frame, pix={0: 1})})
+        self.assertTrue(new.endswith(sprite.encode_frame(other)))
+
+
+class Pcx(unittest.TestCase):
+    def test_round_trip(self):
+        w, h = 70, 3
+        px = bytes((x * y) % 256 for y in range(h) for x in range(w))
+        head = bytearray(128)
+        struct.pack_into('<6H', head, 4, 0, 0, w - 1, h - 1, w, h)
+        data = image_text.save_pcx(bytes(head) + b'\x0c' + bytes(768), px, w)
+        self.assertEqual(image_text.load_pcx(data)[:3], (w, h, px))
+
+
+class Places(unittest.TestCase):
+    def test_labels(self):
+        data = bytearray(places.MAP0 + places.MAPS * places.MAP_SIZE)
+        data[places.MAP0:places.MAP0 + 16] = b'castle of heaven'
+        data[places.MAP0 + places.RECORD] = ord('?')
+        self.assertEqual(list(places.labels(bytes(data))), [(places.MAP0, 'castle of \nheaven')])
+
+    def test_every_name_fits_one_line(self):
+        for e in catalog.load(os.path.join(ROOT, 'locales', 'zh-CN', 'catalog', 'places.json')):
+            if e['disposition'] == 'translated':
+                self.assertLessEqual(len(catalog.gb(e['target'])), places.LINE, e['id'])
+
+
+if __name__ == '__main__':
+    unittest.main()
