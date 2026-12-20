@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "locale": "zh-CN",
- "source_revision": "Genesis2.bin sha256:58dd3c8620c789d4b8a9be2a189bb3113de420530ea6cb3e02f6a7022de65e48; DOSINST.ARJ/*.EXE",
+ "source_revision": "DOSINST.ARJ/*.EXE",
  "strings": [
   {
    "id": "CHP.EXE:0500b3",
@@ -6003,7 +6003,7 @@
    "text_role": "other",
    "source": "제거 하신 후 게임을 다시 실행하세요.",
    "source_sha256": "b24e026db209aa3b6ae96a6cbc6ff34980c22f21bea09e5326314c711db67ca5",
-   "target": "然后重新运行游戏。",
+   "target": "然后重新运行游戏",
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
@@ -6107,7 +6107,7 @@
    "text_role": "other",
    "source": "면 시스템이 다운될 수 있습니",
    "source_sha256": "cae8d5fbdf5745ba8814e9052af92a838ef40032683a9f46b53e0a2f489c9837",
-   "target": "会死机。如果没有声音或系统",
+   "target": "会死机；如果没有声音或系统",
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
@@ -6133,7 +6133,7 @@
    "text_role": "other",
    "source": "시스템이 다운되면 다른 값으로",
    "source_sha256": "097439e3c1af9bbe627683688abc84002401336c02e6aa126f6af791819847cf",
-   "target": "进行设置。",
+   "target": "进行设置",
    "disposition": "translated",
    "review": "needs_review",
    "review_source_sha256": null,
@@ -6146,11 +6146,11 @@
    "text_role": "other",
    "source": " 설정하세요.",
    "source_sha256": "16252e81678cdc77f0434b332a33207673800b92375bf684b7008f594478ffbc",
-   "target": " ",
-   "disposition": "translated",
+   "target": "",
+   "disposition": "intentional_empty",
    "review": "needs_review",
    "review_source_sha256": null,
-   "reason": ""
+   "reason": "这句话已并入上一行，此行留空"
   },
   {
    "id": "SNDSETUP.EXE:02012e",

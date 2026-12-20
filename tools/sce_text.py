@@ -91,7 +91,7 @@ def wrap(s, width=WIDTH):
     for para in s.split('\n'):
         cur, w = '', 0
         for ch in para:
-            cw = len(ch.encode('gb2312'))
+            cw = len(C.gb(ch))
             if w + cw > width:
                 if ch in NO_START or cur[-1] in NO_END or (cw == 1 and ch != ' ' and cur[-1:].isascii() and cur[-1] != ' '):
                     k = len(cur) - 1
@@ -102,7 +102,7 @@ def wrap(s, width=WIDTH):
                 else:
                     lines.append(cur)
                     cur = ''
-                w = len(cur.encode('gb2312'))
+                w = len(C.gb(cur))
             cur += ch
             w += cw
         lines.append(cur)
@@ -139,7 +139,7 @@ def encode(e, op, errors):
         if len(lines) > LINES:
             errors.append(f"{e['id']}: {len(lines)} lines (max {LINES})")
         t = '\n'.join(lines)
-    raw = (t.rstrip('\n') + '\n').encode('gb2312') + b'\0'
+    raw = C.gb(t.rstrip('\n') + '\n') + b'\0'
     if len(raw) > MAX_BYTES[op]:
         errors.append(f"{e['id']}: {len(raw)} bytes (max {MAX_BYTES[op]})")
     return raw

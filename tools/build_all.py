@@ -30,6 +30,7 @@ def main(orig, font, out):
     run('names.py', 'items', cat('names'), o('ITEM.DAT'), t('ITEM.DAT'))
     run('names.py', 'units', cat('names'), o('BLACKBOX.DEF'), out)
     run('names.py', 'units', cat('names'), o('CSTLDATA'), t('CSTLDATA'))
+    run('names.py', 'events', cat('names'), o('CSTLDATA'), t('CSTLDATA'))
     run('sce_text.py', 'build', o('SCENARIO'), cat('sce'), t('SCENARIO'))
     run('names.py', 'units', cat('names'), t('SCENARIO'), t('SCENARIO'))
     for d in ('CSTLDATA', 'SCENARIO'):

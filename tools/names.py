@@ -1,14 +1,17 @@
-"""Names stored in fixed slots: units (SCE, TWN, BLACKBOX.DEF) and ITEM.DAT.
+"""Names stored in fixed slots: units (SCE, TWN, BLACKBOX.DEF), events, ITEM.DAT.
 
 Unit names are matched as whole NUL-terminated strings, longest first, so only
 the known slots change.  Unit slots hold 10 bytes + NUL, centred like the
-original; villager slots hold 20 bytes; item slots 15 bytes.
+original; villager slots hold 20 bytes; item slots 15 bytes.  Town events
+(CSTLDATA/*.EVE) are arrays of 16-bit words: an "add actor" command is the word
+0x0D, four argument words and a 20-word name with one character byte per word.
 
 Usage: names.py units names.json <in_file_or_dir...> <out_dir>
+       names.py events names.json <CSTLDATA> <out_dir>
        names.py items names.json ITEM.DAT <out_file>
        names.py extract <dos_dir> names.json
 """
-import glob, json, os, re, sys
+import glob, json, os, re, struct, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import catalog as C
@@ -28,9 +31,44 @@ def entry(i, res, src, kind):
     return C.entry(i, res, kind, 'other', src)
 
 
+def event_names(d):
+    """yield (byte offset of the name, name bytes) for every actor command"""
+    w = struct.unpack(f'<{len(d) // 2}H', d[:len(d) // 2 * 2])
+    for i in range(len(w) - 24):
+        s = w[i + 5:i + 25]
+        if w[i] == 0x0d and w[i + 4] == 0 and s[0] and max(s) < 256:
+            yield i * 2 + 10, bytes(s).split(b'\0')[0]
+
+
+def event_source(raw):
+    """Readable source text; a few originals are mistyped and not valid Johab."""
+    return clean(raw) or ''.join(f'\\x{b:02x}' for b in raw)
+
+
+def patch_events(cat, src, out):
+    names = {e['source']: C.gb(e['target']) for e in load(cat, ('event',))}
+    os.makedirs(out, exist_ok=True)
+    n, files = 0, sorted(glob.glob(os.path.join(src, '*.EVE')))
+    for f in files:
+        d = bytearray(open(f, 'rb').read())
+        for p, raw in list(event_names(bytes(d))):
+            t = names.get(event_source(raw))
+            if t is None:
+                continue
+            if len(t) > 19:
+                raise SystemExit(f'{f}@{p:#x}: target longer than 19 bytes')
+            d[p:p + 40] = struct.pack('<20H', *t.ljust(20, b'\0'))
+            n += 1
+        open(os.path.join(out, os.path.basename(f)), 'wb').write(d)
+    print(n, 'event actor names written in', len(files), 'files')
+
+
+# unit slots with leftovers after the NUL, which the general rule skips
+LEFTOVER = {('43-2.SCE', 0x148a), ('43-2.SCE', 0x1622)}
+
+
 def extract(dos, cat):
     import sce_text as S
-    import struct
     units, towns, items = set(), set(), {}
     stride = 0x88
     for f in S.files(os.path.join(dos, 'SCENARIO')):
@@ -64,6 +102,9 @@ def extract(dos, cat):
                     break
     out = [entry(f'unit:{t}', 'SCE/TWN/BLACKBOX.DEF', t, 'unit') for t in sorted(units)]
     out += [entry(f'town:{t}', 'CSTLDATA/*.TWN', t, 'villager') for t in sorted(towns - units)]
+    events = {event_source(raw) for f in glob.glob(os.path.join(dos, 'CSTLDATA', '*.EVE'))
+              for _, raw in event_names(open(f, 'rb').read())}
+    out += [entry(f'event:{t}', 'CSTLDATA/*.EVE', t, 'event') for t in sorted(events)]
     d = open(os.path.join(dos, 'ITEM.DAT'), 'rb').read()
     for k in range(0, len(d) // 0x42):
         t = clean(d[k * 0x42 + 1:k * 0x42 + 16])
@@ -78,7 +119,7 @@ def load(cat, kinds):
 
 def slot(e):
     """-> (source bytes, target bytes), both NUL padded to the same length"""
-    s, t = e['source'].encode('johab'), e['target'].encode('gb2312')
+    s, t = e['source'].encode('johab'), C.gb(e['target'])
     if e['context'] == 'unit':
         if len(t) > 10:
             raise SystemExit(f"{e['id']}: target longer than 10 bytes")
@@ -101,7 +142,9 @@ def patch_units(cat, inputs, out):
             i = -1
             while (i := d.find(key, i + 1)) >= 0:
                 # villager slots may hold leftovers after the NUL; unit slots must be clean
-                if i in done or (kind == 'unit' and any(d[i + len(key):i + len(s)])):
+                if i in done or (
+                        kind == 'unit' and any(d[i + len(key):i + len(s)])
+                        and (os.path.basename(f), i) not in LEFTOVER):
                     continue
                 # a longer name that was already replaced must not be touched again
                 d[i:i + len(s)] = t
@@ -119,7 +162,7 @@ def patch_items(cat, src, dst):
         p = int(e['id'][5:]) * 0x42 + 1
         if clean(d[p:p + 15]) != e['source']:
             raise SystemExit(e['id'] + ': source does not match')
-        t = e['target'].encode('gb2312')
+        t = C.gb(e['target'])
         if len(t) > 14:
             raise SystemExit(e['id'] + ': target longer than 14 bytes')
         d[p:p + 15] = t.ljust(15, b'\0')
@@ -131,7 +174,9 @@ def patch_items(cat, src, dst):
 KNOWN = set()
 if __name__ == '__main__':
     cmd, cat, *rest = sys.argv[1:]
-    if cmd == 'items':
+    if cmd == 'events':
+        patch_events(cat, *rest)
+    elif cmd == 'items':
         patch_items(cat, *rest)
     elif cmd == 'units':
         ins = []

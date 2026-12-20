@@ -6,6 +6,11 @@ def sha(s):
     return hashlib.sha256(s.encode('utf-8')).hexdigest()
 
 
+def gb(s):
+    """Encode for the game font: GB 2312, with the middle dot at its 0xA1A4 cell."""
+    return s.replace('·', '\u30fb').encode('gb2312')
+
+
 def entry(eid, resource, context, role, source, **kw):
     """A new, untranslated catalog entry."""
     e = dict(id=eid, resource=resource, context=context, text_role=role, source=source,
@@ -20,10 +25,10 @@ def load(path):
 
 
 def translated(path):
-    """id -> entry for everything that has a translated target; checks the source digest."""
+    """id -> entry for everything that replaces the source; checks the source digest."""
     out = {}
     for e in load(path):
-        if e['disposition'] != 'translated':
+        if e['disposition'] not in ('translated', 'intentional_empty'):
             continue
         if sha(e['source']) != e['source_sha256']:
             raise SystemExit(f"{e['id']}: source_sha256 mismatch")

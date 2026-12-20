@@ -70,7 +70,7 @@ def build(exe_dir, cat_path, out_dir):
             if len(want) > n or raw != want.ljust(n + 1, b'\0'):
                 raise SystemExit(f"{e['id']}: source changed")
             try:
-                b = e['target'].encode('gb2312')
+                b = C.gb(e['target'])
             except UnicodeEncodeError as ex:
                 raise SystemExit(f"{e['id']}: not GB2312: {e['target'][ex.start:ex.end]!r}")
             if len(b) > n:

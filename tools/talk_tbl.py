@@ -72,7 +72,7 @@ def encode_target(t, eid):
     if '\n' in t or '{' in t or '}' in t:
         raise SystemExit(f'{eid}: target must be one line without braces')
     try:
-        return t.encode('gb2312')
+        return C.gb(t)
     except UnicodeEncodeError as ex:
         raise SystemExit(f'{eid}: character not in GB2312: {t[ex.start:ex.end]!r}')
 
@@ -117,7 +117,7 @@ def layout(target, source):
             col = 0
             was_break = True
             continue
-        w = len(u.encode('gb2312'))
+        w = len(C.gb(u))
         if u == ' ' and col == 0 and out and not was_break:
             continue
         if col and col + w > WIDTH and w <= WIDTH:
@@ -126,13 +126,13 @@ def layout(target, source):
             col = 0
         while col + w > WIDTH:         # over-long unit: plain wrap
             for k in range(1, len(u) + 1):
-                if col + len(u[:k].encode('gb2312')) > WIDTH:
+                if col + len(C.gb(u[:k])) > WIDTH:
                     break
             head, u = u[:k - 1], u[k - 1:]
-            n = len(head.encode('gb2312'))
+            n = len(C.gb(head))
             out += head + ' ' * (WIDTH - col - n)
             pos += WIDTH - col
-            col, w = 0, len(u.encode('gb2312'))
+            col, w = 0, len(C.gb(u))
         out += u
         was_break = False
         pos += w
