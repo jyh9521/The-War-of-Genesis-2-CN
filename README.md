@@ -34,6 +34,7 @@
 ## 文档
 
 - [BUILDING.md](BUILDING.md)：构建和检查
+- [docs/GLOSSARY.md](docs/GLOSSARY.md)：名词表
 - [TRANSLATING.md](TRANSLATING.md)：修改译文
 - [TECHNICAL.md](TECHNICAL.md)：程序改动的原理
 - [docs/FILE_FORMATS.md](docs/FILE_FORMATS.md)：文件格式

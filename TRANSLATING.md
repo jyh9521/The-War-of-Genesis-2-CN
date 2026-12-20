@@ -10,16 +10,17 @@
 | `catalog/names.json` | 人名和物品名 | 人物 10 字节，村民 20 字节，物品 15 字节 |
 | `catalog/places.json` | 地图地名 | 10 字节，即 5 个汉字 |
 | `images.json` | 图片里的文字和绘制步骤 | 以对比图为准 |
-| `glossary.tsv` | 韩文和中文译名对照 | |
+| `glossary.tsv` | 名词表，网页版是 [docs/GLOSSARY.md](docs/GLOSSARY.md) | |
 
 一个汉字占 2 字节，字符必须在 GB2312 内，间隔号写 `·`。标点和语气规则见 [STYLE.md](locales/zh-CN/STYLE.md)，其中非剧情、非对话的句子没有逗号或顿号时，句末不加句号。
 
 每条记录的 `source` 和 `source_sha256` 不要改。改 `target` 后把 `disposition` 设为 `translated`，`review` 设为 `needs_review`；保留原文时用 `keep_source` 并写明 `reason`。
 
-新增译名先查 `glossary.tsv`，同一个名字在剧情、地图和人名表里要一致。改完运行：
+译名以 `glossary.tsv` 为准，剧情、地图和人名表里要一致。新增或修改译名时先改它，再运行 `python tools/glossary.py build`；`glossary.py report` 列出原文有某个名词、译文里却没有对应译名的对话。改完运行：
 
 ```powershell
 python tools/check_catalogs.py
+python tools/glossary.py check
 python tools/build_all.py work/dos work/out
 ```
 

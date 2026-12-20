@@ -36,6 +36,7 @@ python tools/build_play.py work/dos work/out "Original Game iso/Genesis2.cue" th
 ```powershell
 python -m unittest discover -s tests
 python tools/check_catalogs.py
+python tools/glossary.py check
 python tools/emu_text.py work/out work/dos
 python tools/emu_ui.py work/out work/emu_ui.png
 python tools/image_text.py sheet work/dos locales/zh-CN/images.json work/out work/images.png
