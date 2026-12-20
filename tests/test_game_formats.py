@@ -3,7 +3,8 @@ import os, struct, sys, unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
-import catalog, image_text, places, sprite
+import numpy as np
+import catalog, image_text, intro, places, sprite
 
 
 def sprite_file(frames):
@@ -56,6 +57,28 @@ class Places(unittest.TestCase):
         for e in catalog.load(os.path.join(ROOT, 'locales', 'zh-CN', 'catalog', 'places.json')):
             if e['disposition'] == 'translated':
                 self.assertLessEqual(len(catalog.gb(e['target'])), places.LINE, e['id'])
+
+
+class Animation(unittest.TestCase):
+    def test_round_trip(self):
+        rng = np.random.default_rng(1)
+        shots = [np.zeros((200, 320), np.uint8)]
+        for k in (0, 1, 40, 3000, 64000):
+            cur = shots[-1].copy()
+            at = rng.integers(0, 64000, k)
+            cur.reshape(-1)[at] = rng.integers(0, 256, k)
+            cur[50:60, 3:300] = k % 251
+            shots.append(cur)
+        data = bytes(128) + b''.join(intro.encode(a, b) for a, b in zip(shots, shots[1:]))
+        for want, (_, _, scr, _) in zip(shots[1:], intro.decode(data), strict=True):
+            self.assertEqual(bytes(scr), want.tobytes())
+
+    def test_repaint(self):
+        mask = np.zeros((200, 320), bool)
+        mask[10:13, 10:13] = True
+        img = np.full((200, 320, 3), 7.)
+        img[mask] = 200
+        self.assertTrue(np.allclose(intro.neighbours(mask)(img), 7))
 
 
 if __name__ == '__main__':

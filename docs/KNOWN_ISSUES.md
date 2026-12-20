@@ -11,8 +11,9 @@
 | GC-005 | 存档读档画面的空位显示 NOT SAVED | fix_pending_verification | medium | localization | |
 | GC-006 | 开头第二段剧情的人名乱码 | fix_pending_verification | high | localization | 名字在 `.EVE` 文件里，已回填 351 处 |
 | GC-007 | 开头洞窟一段没有背景音乐 | wont_fix | low | original_game | 已从场景数据和程序代码确认，原版就是无音乐 |
-| GC-008 | 开场动画里有一行韩文 | deferred | low | localization | 在 `SOFTMAX.FLI` 里，需要逐帧处理 |
+| GC-008 | 开场动画里的对白、回合提示和地名没有汉化 | fix_pending_verification | low | localization | 逐帧重画 232 帧，改好的动画放在游戏目录 |
 | GC-009 | 全部译文未经第二遍校对 | open | medium | localization | 记录的 `review` 均为待校对 |
 | GC-010 | 后续章节没有在游戏内跑过 | open | medium | unknown | 换行、溢出和流程都需要实测 |
+| GC-011 | 退出等按钮按下后变回英文 | fix_pending_verification | low | localization | 按下状态的图片在 `CHP.EXE` 和 `PACK.EXE` 里 |
 
 新问题按这些字段补充：章节和场景、复现步骤、预期和实际结果、提交号、原版是否相同。

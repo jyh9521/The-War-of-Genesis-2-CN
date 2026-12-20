@@ -2,6 +2,30 @@
 ISO9660 image and unpack its file tree. Original inputs are only read."""
 import os, struct, sys
 
+def read_file(bin_path, name):
+    """One file of the data track, e.g. GENESIS2/SOFTMAX.FLI."""
+    with open(bin_path, 'rb') as f:
+        def read(lba, size):
+            f.seek(lba * 2352)
+            raw = f.read(-(-size // 2048) * 2352)
+            return b''.join(raw[i + 16:i + 2064] for i in range(0, len(raw), 2352))[:size]
+        lba, size = struct.unpack_from('<I4xI', read(16, 2048), 156 + 2)
+        for part in name.split('/'):
+            data, pos, found = read(lba, size), 0, None
+            while pos < len(data):
+                n = data[pos]
+                if n == 0:
+                    pos = (pos // 2048 + 1) * 2048
+                    continue
+                if data[pos + 33:pos + 33 + data[pos + 32]].decode('latin1').split(';')[0] == part:
+                    found = struct.unpack_from('<I4xI', data, pos + 2)
+                pos += n
+            if not found:
+                raise SystemExit(f'{name}: not on the disc')
+            lba, size = found
+        return read(lba, size)
+
+
 def bin_to_iso(bin_path, iso_path, sectors):
     with open(bin_path, 'rb') as f, open(iso_path, 'wb') as o:
         for _ in range(sectors):
