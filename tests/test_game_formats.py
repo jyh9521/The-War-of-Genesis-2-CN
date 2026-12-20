@@ -4,7 +4,7 @@ import os, struct, sys, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import numpy as np
-import catalog, image_text, intro, places, sprite
+import catalog, image_text, intro, places, sce_text, sprite
 
 
 def sprite_file(frames):
@@ -57,6 +57,16 @@ class Places(unittest.TestCase):
         for e in catalog.load(os.path.join(ROOT, 'locales', 'zh-CN', 'catalog', 'places.json')):
             if e['disposition'] == 'translated':
                 self.assertLessEqual(len(catalog.gb(e['target'])), places.LINE, e['id'])
+
+
+class Narration(unittest.TestCase):
+    def test_lines_are_centred(self):
+        self.assertEqual(sce_text.centre('\n\n  一二三四\n12 \n' + '字' * 16),
+                         '\n\n' + ' ' * 12 + '一二三四\n' + ' ' * 15 + '12\n' + '字' * 16)
+
+    def test_scattered_layout_is_kept(self):
+        text = '\n哇！\n' + ' ' * 21 + '哇！'
+        self.assertEqual(sce_text.centre(text), text)
 
 
 class Animation(unittest.TestCase):

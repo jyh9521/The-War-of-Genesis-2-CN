@@ -49,6 +49,7 @@ python tools/emu_text.py work/out work/dos
 python tools/emu_ui.py work/out work/emu_ui.png
 python tools/emu_fixes.py work/dos work/out
 python tools/emu_delay.py work/dos work/out
+python tools/emu_pace.py work/out
 python tools/image_text.py sheet work/dos locales/zh-CN/images.json work/out work/images.png
 python tools/inputs.py digest work/out
 python tools/intro.py verify work/disc/GENESIS2/SOFTMAX.FLI locales/zh-CN/intro.json play/game/SOFTMAX.FLI
@@ -56,4 +57,4 @@ python tools/check_docs.py
 python tools/check_doc_voice.py
 ```
 
-`emu_text.py` 和 `emu_ui.py` 在模拟器里单独执行改过的绘字函数，不启动游戏。`emu_fixes.py` 用同样的方法对比原版和中文版，确认重复附魔等情况不再停下来等按键。`emu_delay.py` 检查片头动画的延时长度。`image_text.py sheet` 输出每张图片改前改后的对比。`inputs.py digest` 输出整个构建结果的摘要，同样的输入和提交应得到同样的值。
+`emu_text.py` 和 `emu_ui.py` 在模拟器里单独执行改过的绘字函数，不启动游戏。`emu_fixes.py` 用同样的方法对比原版和中文版，确认重复附魔等情况不再停下来等按键。`emu_delay.py` 检查片头动画的延时长度。`emu_pace.py` 检查地图滚动和大地图移动的帧率，以及对话框正文的位置。`image_text.py sheet` 输出每张图片改前改后的对比。`inputs.py digest` 输出整个构建结果的摘要，同样的输入和提交应得到同样的值。

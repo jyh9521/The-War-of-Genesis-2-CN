@@ -21,6 +21,7 @@ HEADER = [8, 8, 10, 7, 7, 8, 8, 11, 7, 5, 5, 5]
 BLOB_LIMIT = 0xFA00
 MAX_BYTES = {0x02: 100, 0x73: 191}
 GOAL, GOAL_SIZE, GOAL_WIDTH = 0xE1, 168, 24   # fixed field; half-width columns of its window
+SCATTERED = 15                # leading spaces that mark a deliberate layout
 WIDTH, LINES = 32, 3          # dialogue box: half-width columns, rows
 NO_START = '，。、！？：；）》」』”’…·～'
 NO_END = '（《「『“‘'
@@ -148,8 +149,16 @@ def extract(root, cat):
     print(len(out), 'strings')
 
 
+def centre(t):
+    """Centre narration in its 32-column area; scattered shouts keep their layout."""
+    lines = t.split('\n')
+    if any(x.strip() and len(x) - len(x.lstrip(' ')) >= SCATTERED for x in lines):
+        return t
+    return '\n'.join(' ' * ((WIDTH - len(C.gb(x.strip(' ')))) // 2) + x.strip(' ') if x.strip() else '' for x in lines)
+
+
 def encode(e, op, errors):
-    t = e['target']
+    t = e['target'] if op == 2 else centre(e['target'])
     if op == 2:
         lines = wrap(t.rstrip('\n'))
         if len(lines) > LINES:

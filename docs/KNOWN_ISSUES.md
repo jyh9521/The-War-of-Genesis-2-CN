@@ -20,5 +20,9 @@
 | GC-014 | 有玩家报告用范戴克施放阳光魔法后卡死 | open | high | original_game | 没有复现。阳光和治愈之风的动画在模拟器里都能正常结束，没有越界写入；施法流程的代码里没有找到原因 |
 | GC-015 | 有玩家报告太阳神殿一战，半藏撤退、雾散之后花屏，无法继续 | open | high | original_game | 没有复现。场景是 6-7B；切换天气和调色板的代码里没有找到原因，需要出问题前的存档 |
 | GC-016 | 片头的两段动画播放过快 | fix_pending_verification | medium | environment | 播放器的延时依赖 DOSBox 没有准确模拟的硬件信号，已改用定时器；DOSBox 里单独测试延时准确 |
+| GC-017 | 空存档位的“没有存档”偏到右边 | fix_pending_verification | cosmetic | localization | 坐标写成了有符号字节放不下的 128，变成负数；改为 127 |
+| GC-018 | 战斗剧情字幕没有居中 | fix_pending_verification | cosmetic | localization | 照搬了韩文的行首空格，现在按译文宽度重新计算 |
+| GC-019 | 大地图事件的对话框文字偏下 | fix_pending_verification | cosmetic | original_game | 没有说话人时第一行空着，正文上移 8 像素 |
+| GC-020 | 人物移动过快 | fix_pending_verification | medium | environment | 战斗走路和大地图移动降到约一半，战斗地图滚动加了帧率上限；城镇事件里的走动没有改 |
 
 新问题按这些字段补充：章节和场景、复现步骤、预期和实际结果、提交号、原版是否相同。

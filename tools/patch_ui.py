@@ -5,6 +5,8 @@
    object.  The original 5x7 and 4x7 routines jump to it when a string contains
    double-byte text; plain ASCII still uses the original code.
 2. Positions and widths that were computed for the original text are adjusted.
+3. Walking and scrolling get a frame limit; on a fast machine the original
+   moves as quickly as it can draw.
 
 Every site pins its original bytes.  The added code needs no new fixups: it
 finds the load address of the data object from an operand that is already
@@ -34,12 +36,29 @@ CHP = dict(
         *[(va, '83f80e', '83f811') for va in (0x1f36a, 0x1f37e, 0x219c2, 0x219d6)],
         # "days remaining": label around the number
         (0x231f2, '6a08', '6a24'), (0x231f6, 'babf000000', 'baba000000'), (0x23208, 'b823000000', 'b808000000'),
-        # empty save slot: centre four characters instead of nine letters
-        *[(va, '6a7d', '6a80') for va in (
+        # empty save slot: centre four characters; 127 is the largest positive operand of push imm8
+        *[(va, '6a7d', '6a7f') for va in (
             0x16ba1, 0x16bc8, 0x16bef, 0x16c16, 0x16c40, 0x16fc7, 0x17088,
             0x17215, 0x1723c, 0x17263, 0x1728a, 0x172b4, 0x175d6, 0x17697)],
     ],
     retarget=[(0x51de3, 0x51de2)],
+    hooks=[
+        (0x2b4d8, '889424a0000000', 'unnamed'),     # map dialogue, after the name row of the first page
+        (0x2030d, 'e876d7ffff', 'travel'),          # travelling on the world map, one pixel per frame
+    ],
+    extra='''
+unnamed:
+    mov byte ptr [esp + 0xa4], dl
+    cmp byte ptr [esp + 0x10], 0
+    jne named
+    sub dword ptr [esp + 0x8c], 8
+named:
+    ret
+travel:
+    call 0x1d83a
+    call 0x1d83a
+    jmp 0x1da88
+''',
 )
 PACK = dict(
     tail=0x41ab5, screen=0x15b9cc, colour=0x529fd, mode=0x1a4048, fg=0x1a4040,
@@ -62,7 +81,18 @@ COMBATII = dict(
     bytes=[
         # class name in the status line: 0x4c - len * 5 / 2
         (0x4876d, '6bc903b84c00000029c898', '8d0c89d1e96a4c5829c898'),
+        # walking: timer ticks (175 Hz) for a step of 4 pixels
+        (0x71115, '0500', '0a00'),
     ],
+    hooks=[(0x4553e, 'e83d940100', 'scroll')],      # map scrolling had no frame limit
+    extra='''
+scroll:
+    pushad
+    call 0x5e8db
+    call 0x5e8db
+    popad
+    jmp 0x5e980
+''',
 )
 TTL = dict(
     bytes=[
@@ -70,7 +100,7 @@ TTL = dict(
         (0x13813, '6a64', '6a70'), (0x13824, '6a64', '6a70'), (0x1383a, '6a5a', '6a70'), (0x1384e, '6a64', '6a70'),
         (0x138f5, 'bd64000000', 'bd70000000'), (0x13ac6, '6a5a', '6a70'), (0x13b1e, '6a5a', '6a70'),
         # empty save slot
-        *[(va, '6a7d', '6a80') for va in (
+        *[(va, '6a7d', '6a7f') for va in (
             0x130df, 0x1310b, 0x13137, 0x13163, 0x13192, 0x135c8, 0x136a1)],
     ],
 )
@@ -320,7 +350,8 @@ def build_code(ks, ui, font_va, font_site):
         src += MAP_LABEL.format(screen=ui['screen'], cont=ui['map_label'][2])
     if 'outlined' in ui:
         src += OUTLINED.format(screen=ui['screen'], bias=ui['bias'], cont=ui['outlined'][2])
-    names = [n for n in ('string', 'width', 'name', 'class', 'map_label', 'centre') if f'\n{n}:\n' in src]
+    src += ui.get('extra', '')
+    names = [n for n in ('string', 'width', 'name', 'class', 'map_label', 'centre', 'unnamed', 'travel', 'scroll') if f'\n{n}:\n' in src]
     code = bytes(ks.asm(src + '\n' + '\n'.join(f'.long {n}' for n in names), base)[0])
     table, code = code[-4 * len(names):], code[:-4 * len(names)]
     return code, {n: int.from_bytes(table[4 * i:4 * i + 4], 'little') for i, n in enumerate(names)}
@@ -342,6 +373,8 @@ def apply(p, name, ks, font_va, font_site):
 
     for va, old, new in ui['bytes']:
         assert len(old) == len(new), hex(va)
+        # push imm8 is sign-extended: 0x80 and above become negative coordinates
+        assert not (len(new) == 4 and new.startswith('6a') and int(new[2:], 16) > 0x7f), hex(va)
         replace(va, old, new)
     for old, new in ui.get('retarget', ()):
         n = 0
@@ -379,4 +412,7 @@ def apply(p, name, ks, font_va, font_site):
         for va, target in ui.get(key, ()):
             p.expect(va, branch(b'\xe8', va, target).hex())
             p.write(va, branch(b'\xe8', va, at[label]))
+    for va, old, label in ui.get('hooks', ()):
+        p.expect(va, old)
+        p.write(va, branch(b'\xe8', va, at[label]).ljust(len(old) // 2, b'\x90'))
     return len(code)
